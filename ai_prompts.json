@@ -1,0 +1,1352 @@
+[
+  {
+    "id": 1,
+    "title": "Dhaka Shahi Kacchi Biryani",
+    "cuisine": "bangladeshi",
+    "category": "rice",
+    "filename": "dhaka-shahi-kacchi-biryani.jpg",
+    "target_path": "/images/recipes/dhaka-shahi-kacchi-biryani.jpg",
+    "prompt": "Professional studio food photography of Dhaka Shahi Kacchi Biryani: Legendary Old Dhaka style dum biryani made with marinated raw mutton, fragrant Chinigura rice, fried potatoes, and saffron milk.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 2,
+    "title": "Beef Kala Bhuna (Chittagong Style)",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "beef-kala-bhuna-chittagong-style.jpg",
+    "target_path": "/images/recipes/beef-kala-bhuna-chittagong-style.jpg",
+    "prompt": "Professional studio food photography of Beef Kala Bhuna (Chittagong Style): The crowning glory of Chittagong cuisine: beef slow-cooked in mustard oil until intensely dark, deeply caramelized, and tender.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 3,
+    "title": "Shorshe Ilish (Hilsa in Mustard Gravy)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "shorshe-ilish-hilsa-in-mustard-gravy.jpg",
+    "target_path": "/images/recipes/shorshe-ilish-hilsa-in-mustard-gravy.jpg",
+    "prompt": "Professional studio food photography of Shorshe Ilish (Hilsa in Mustard Gravy): Padma River Hilsa steaks gently simmered in stone-ground yellow and black mustard paste with green chilies and pungent mustard oil.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 4,
+    "title": "Chingri Malai Curry",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "chingri-malai-curry.jpg",
+    "target_path": "/images/recipes/chingri-malai-curry.jpg",
+    "prompt": "Professional studio food photography of Chingri Malai Curry: Royal freshwater Golda Chingri (giant prawns) cooked in rich, silky coconut milk flavored with cardamom, cinnamon, and mild green chilies.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 5,
+    "title": "Morog Polao (Traditional Bengali Chicken Pilaf)",
+    "cuisine": "bangladeshi",
+    "category": "rice",
+    "filename": "morog-polao-traditional-bengali-chicken-pilaf.jpg",
+    "target_path": "/images/recipes/morog-polao-traditional-bengali-chicken-pilaf.jpg",
+    "prompt": "Professional studio food photography of Morog Polao (Traditional Bengali Chicken Pilaf): A celebration centerpiece: bone-in chicken thighs braised in yogurt and spices, layered with fragrant Kalijira rice, alu bukhara, and mawa.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 6,
+    "title": "Beef Mezbeni Gosht",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "beef-mezbeni-gosht.jpg",
+    "target_path": "/images/recipes/beef-mezbeni-gosht.jpg",
+    "prompt": "Professional studio food photography of Beef Mezbeni Gosht: Chittagong traditional feast beef braised with mustard oil, fenugreek, dried whole red chilies, and white poppy seeds.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 7,
+    "title": "Old Dhaka Beef Tehari",
+    "cuisine": "bangladeshi",
+    "category": "rice",
+    "filename": "old-dhaka-beef-tehari.jpg",
+    "target_path": "/images/recipes/old-dhaka-beef-tehari.jpg",
+    "prompt": "Professional studio food photography of Old Dhaka Beef Tehari: Small tender cubes of beef cooked in pure mustard oil, green chilies, and whole spices, then tossed with Chinigura rice.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 8,
+    "title": "Rui Macher Jhol with Cauliflower & Potatoes",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "rui-macher-jhol-with-cauliflower-potatoes.jpg",
+    "target_path": "/images/recipes/rui-macher-jhol-with-cauliflower-potatoes.jpg",
+    "prompt": "Professional studio food photography of Rui Macher Jhol with Cauliflower & Potatoes: Everyday Bengali comfort meal: shallow-fried Rohu carp steaks simmered in light cumin-ginger broth with potatoes and winter cauliflower.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 9,
+    "title": "Bhuna Khichuri with Fried Eggplant",
+    "cuisine": "bangladeshi",
+    "category": "rice",
+    "filename": "bhuna-khichuri-with-fried-eggplant.jpg",
+    "target_path": "/images/recipes/bhuna-khichuri-with-fried-eggplant.jpg",
+    "prompt": "Professional studio food photography of Bhuna Khichuri with Fried Eggplant: Rainy-day Bengali staple made with roasted moong dal, Chinigura rice, ghee, and whole warming spices.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 10,
+    "title": "Aloo Bhorta (Spicy Mashed Potatoes with Mustard Oil)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "aloo-bhorta-spicy-mashed-potatoes-with-mustard-oil.jpg",
+    "target_path": "/images/recipes/aloo-bhorta-spicy-mashed-potatoes-with-mustard-oil.jpg",
+    "prompt": "Professional studio food photography of Aloo Bhorta (Spicy Mashed Potatoes with Mustard Oil): The quintessential comfort bhorta: boiled potatoes mashed with fried dried red chilies, chopped raw shallots, and pungent mustard oil.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 11,
+    "title": "Begun Bhorta (Smoky Fire-Roasted Eggplant Mash)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "begun-bhorta-smoky-fire-roasted-eggplant-mash.jpg",
+    "target_path": "/images/recipes/begun-bhorta-smoky-fire-roasted-eggplant-mash.jpg",
+    "prompt": "Professional studio food photography of Begun Bhorta (Smoky Fire-Roasted Eggplant Mash): Whole eggplant roasted directly over open flame until charred and smoky, mashed with garlic, green chilies, and raw mustard oil.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 12,
+    "title": "Dim Bhuna (Caramelized Onion Spiced Egg Curry)",
+    "cuisine": "bangladeshi",
+    "category": "breakfast",
+    "filename": "dim-bhuna-caramelized-onion-spiced-egg-curry.jpg",
+    "target_path": "/images/recipes/dim-bhuna-caramelized-onion-spiced-egg-curry.jpg",
+    "prompt": "Professional studio food photography of Dim Bhuna (Caramelized Onion Spiced Egg Curry): Hard-boiled eggs prick-scored and fried in turmeric oil, then braised in thick, deeply spiced onion and tomato gravy.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 13,
+    "title": "Ilish Macher Paturi",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "ilish-macher-paturi.jpg",
+    "target_path": "/images/recipes/ilish-macher-paturi.jpg",
+    "prompt": "Professional studio food photography of Ilish Macher Paturi: Hilsa fish steaks coated with stone-ground mustard, coconut paste, and green chilies, wrapped in fresh banana leaves and pan-steamed.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 14,
+    "title": "Mutton Rezala (Dhaka Mughlai White Curry)",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "mutton-rezala-dhaka-mughlai-white-curry.jpg",
+    "target_path": "/images/recipes/mutton-rezala-dhaka-mughlai-white-curry.jpg",
+    "prompt": "Professional studio food photography of Mutton Rezala (Dhaka Mughlai White Curry): A delicate royal Mughlai dish: tender mutton simmered in fragrant yogurt, cashew paste, mawa, white pepper, and mita attar.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 15,
+    "title": "Chitol Macher Muitha (Fish Dumpling Curry)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "chitol-macher-muitha-fish-dumpling-curry.jpg",
+    "target_path": "/images/recipes/chitol-macher-muitha-fish-dumpling-curry.jpg",
+    "prompt": "Professional studio food photography of Chitol Macher Muitha (Fish Dumpling Curry): Feather-light dumplings scraped from fresh clown knifefish, poached in spiced broth, then simmered in rich tomato gravy.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 16,
+    "title": "Pabda Macher Tel Jhol",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "pabda-macher-tel-jhol.jpg",
+    "target_path": "/images/recipes/pabda-macher-tel-jhol.jpg",
+    "prompt": "Professional studio food photography of Pabda Macher Tel Jhol: Delicate freshwater butterfish gently poached in mustard oil infused with nigella seeds and fresh slit green chilies.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 17,
+    "title": "Lau Chingri (Bottle Gourd with Baby Prawns)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "lau-chingri-bottle-gourd-with-baby-prawns.jpg",
+    "target_path": "/images/recipes/lau-chingri-bottle-gourd-with-baby-prawns.jpg",
+    "prompt": "Professional studio food photography of Lau Chingri (Bottle Gourd with Baby Prawns): Sweet, tender matchstick bottle gourd cooked with sweet baby river prawns, turmeric, and fresh cilantro.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 18,
+    "title": "Piyaju (Crispy Red Lentil & Onion Fritters)",
+    "cuisine": "bangladeshi",
+    "category": "snack",
+    "filename": "piyaju-crispy-red-lentil-onion-fritters.jpg",
+    "target_path": "/images/recipes/piyaju-crispy-red-lentil-onion-fritters.jpg",
+    "prompt": "Professional studio food photography of Piyaju (Crispy Red Lentil & Onion Fritters): The definitive Iftar snack: coarsely ground masoor dal fritters packed with crunchy sliced onions and green chilies.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 19,
+    "title": "Mishti Doi (Clay Pot Caramelized Sweet Yogurt)",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "mishti-doi-clay-pot-caramelized-sweet-yogurt.jpg",
+    "target_path": "/images/recipes/mishti-doi-clay-pot-caramelized-sweet-yogurt.jpg",
+    "prompt": "Professional studio food photography of Mishti Doi (Clay Pot Caramelized Sweet Yogurt): Iconic Bengali sweet yogurt set in earthen clay pots, flavored with caramelized palm jaggery and reduced whole milk.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 20,
+    "title": "Patishapta Pitha",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "patishapta-pitha.jpg",
+    "target_path": "/images/recipes/patishapta-pitha.jpg",
+    "prompt": "Professional studio food photography of Patishapta Pitha: Delicate crepes made from rice flour and semolina, rolled around a luscious filling of condensed milk kheer and coconut.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 21,
+    "title": "Tel Koi (Climbing Perch in Mustard Gravy)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "tel-koi-climbing-perch-in-mustard-gravy.jpg",
+    "target_path": "/images/recipes/tel-koi-climbing-perch-in-mustard-gravy.jpg",
+    "prompt": "Professional studio food photography of Tel Koi (Climbing Perch in Mustard Gravy): Spicy mustard oil braised climbing perch with green chilies.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 22,
+    "title": "Rui Posto (Carp in Poppy Seed Paste)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "rui-posto-carp-in-poppy-seed-paste.jpg",
+    "target_path": "/images/recipes/rui-posto-carp-in-poppy-seed-paste.jpg",
+    "prompt": "Professional studio food photography of Rui Posto (Carp in Poppy Seed Paste): Rohu steaks cooked in silky poppy seed paste with green chilies.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 23,
+    "title": "Shutki Bhuna (Spicy Dried Loitta Fish)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "shutki-bhuna-spicy-dried-loitta-fish.jpg",
+    "target_path": "/images/recipes/shutki-bhuna-spicy-dried-loitta-fish.jpg",
+    "prompt": "Professional studio food photography of Shutki Bhuna (Spicy Dried Loitta Fish): Dried fish braised with heavy garlic, onions, and red chilies.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 24,
+    "title": "Cholar Dal with Coconut",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "cholar-dal-with-coconut.jpg",
+    "target_path": "/images/recipes/cholar-dal-with-coconut.jpg",
+    "prompt": "Professional studio food photography of Cholar Dal with Coconut: Split Bengal gram cooked with fried coconut slices and whole spices.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 25,
+    "title": "Luchi (Bengali Deep-Fried Puffed Bread)",
+    "cuisine": "bangladeshi",
+    "category": "breakfast",
+    "filename": "luchi-bengali-deep-fried-puffed-bread.jpg",
+    "target_path": "/images/recipes/luchi-bengali-deep-fried-puffed-bread.jpg",
+    "prompt": "Professional studio food photography of Luchi (Bengali Deep-Fried Puffed Bread): Golden puffed maida flatbreads fried in pure ghee.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 26,
+    "title": "Beguni (Crispy Eggplant Fritters)",
+    "cuisine": "bangladeshi",
+    "category": "snack",
+    "filename": "beguni-crispy-eggplant-fritters.jpg",
+    "target_path": "/images/recipes/beguni-crispy-eggplant-fritters.jpg",
+    "prompt": "Professional studio food photography of Beguni (Crispy Eggplant Fritters): Eggplant slices dipped in spiced chickpea batter and fried crisp.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 27,
+    "title": "Khasir Mangshor Jhol (Home Mutton Curry)",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "khasir-mangshor-jhol-home-mutton-curry.jpg",
+    "target_path": "/images/recipes/khasir-mangshor-jhol-home-mutton-curry.jpg",
+    "prompt": "Professional studio food photography of Khasir Mangshor Jhol (Home Mutton Curry): Traditional Sunday mutton curry with big golden potato chunks.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 28,
+    "title": "Murgir Lal Jhol (Spicy Red Chicken Curry)",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "murgir-lal-jhol-spicy-red-chicken-curry.jpg",
+    "target_path": "/images/recipes/murgir-lal-jhol-spicy-red-chicken-curry.jpg",
+    "prompt": "Professional studio food photography of Murgir Lal Jhol (Spicy Red Chicken Curry): Classic rustic chicken curry with deeply browned onions.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 29,
+    "title": "Mochar Ghonto (Banana Blossom Curry)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "mochar-ghonto-banana-blossom-curry.jpg",
+    "target_path": "/images/recipes/mochar-ghonto-banana-blossom-curry.jpg",
+    "prompt": "Professional studio food photography of Mochar Ghonto (Banana Blossom Curry): Finely chopped banana flower braised with coconut and chickpeas.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 30,
+    "title": "Dhokar Dalna (Lentil Cake Curry)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "dhokar-dalna-lentil-cake-curry.jpg",
+    "target_path": "/images/recipes/dhokar-dalna-lentil-cake-curry.jpg",
+    "prompt": "Professional studio food photography of Dhokar Dalna (Lentil Cake Curry): Steamed and fried chana dal cakes simmered in ginger-cumin sauce.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 31,
+    "title": "Chanar Dalna (Cottage Cheese Curry)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "chanar-dalna-cottage-cheese-curry.jpg",
+    "target_path": "/images/recipes/chanar-dalna-cottage-cheese-curry.jpg",
+    "prompt": "Professional studio food photography of Chanar Dalna (Cottage Cheese Curry): Fresh handmade paneer cubes cooked in tomato and garam masala gravy.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 32,
+    "title": "Potol Posto (Pointed Gourd with Poppy Seeds)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "potol-posto-pointed-gourd-with-poppy-seeds.jpg",
+    "target_path": "/images/recipes/potol-posto-pointed-gourd-with-poppy-seeds.jpg",
+    "prompt": "Professional studio food photography of Potol Posto (Pointed Gourd with Poppy Seeds): Tender pointed gourd simmered in creamy poppy seed paste.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 33,
+    "title": "Borboti Bhorta (Yardlong Bean Mash)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "borboti-bhorta-yardlong-bean-mash.jpg",
+    "target_path": "/images/recipes/borboti-bhorta-yardlong-bean-mash.jpg",
+    "prompt": "Professional studio food photography of Borboti Bhorta (Yardlong Bean Mash): Boiled yardlong beans mashed with garlic, dried chilies, and mustard oil.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 34,
+    "title": "Tomato Bhorta (Charred Tomato Mash)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "tomato-bhorta-charred-tomato-mash.jpg",
+    "target_path": "/images/recipes/tomato-bhorta-charred-tomato-mash.jpg",
+    "prompt": "Professional studio food photography of Tomato Bhorta (Charred Tomato Mash): Flame-charred tomatoes mashed with raw shallots and mustard oil.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 35,
+    "title": "Dal Puri (Spiced Lentil Stuffed Bread)",
+    "cuisine": "bangladeshi",
+    "category": "breakfast",
+    "filename": "dal-puri-spiced-lentil-stuffed-bread.jpg",
+    "target_path": "/images/recipes/dal-puri-spiced-lentil-stuffed-bread.jpg",
+    "prompt": "Professional studio food photography of Dal Puri (Spiced Lentil Stuffed Bread): Crispy puffed breads filled with seasoned yellow lentils.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 36,
+    "title": "Chachchari (Mixed Vegetable Mustard Stir-Fry)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "chachchari-mixed-vegetable-mustard-stir-fry.jpg",
+    "target_path": "/images/recipes/chachchari-mixed-vegetable-mustard-stir-fry.jpg",
+    "prompt": "Professional studio food photography of Chachchari (Mixed Vegetable Mustard Stir-Fry): Seasonal vegetable medley stir-fried with mustard seed paste.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 37,
+    "title": "Shobji Labra (Traditional Mixed Vegetables)",
+    "cuisine": "bangladeshi",
+    "category": "vegetarian",
+    "filename": "shobji-labra-traditional-mixed-vegetables.jpg",
+    "target_path": "/images/recipes/shobji-labra-traditional-mixed-vegetables.jpg",
+    "prompt": "Professional studio food photography of Shobji Labra (Traditional Mixed Vegetables): Festive vegetable medley slow-simmered with paanch phoron and ghee.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 38,
+    "title": "Fulkopi Diye Rui Mach (Carp with Winter Cauliflower)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "fulkopi-diye-rui-mach-carp-with-winter-cauliflower.jpg",
+    "target_path": "/images/recipes/fulkopi-diye-rui-mach-carp-with-winter-cauliflower.jpg",
+    "prompt": "Professional studio food photography of Fulkopi Diye Rui Mach (Carp with Winter Cauliflower): Fresh fish and cauliflower simmered in fragrant light broth.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 39,
+    "title": "Doodh Maach (Fish in Milk Gravy)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "doodh-maach-fish-in-milk-gravy.jpg",
+    "target_path": "/images/recipes/doodh-maach-fish-in-milk-gravy.jpg",
+    "prompt": "Professional studio food photography of Doodh Maach (Fish in Milk Gravy): Barramundi steaks gently cooked in whole milk with green cardamom.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 40,
+    "title": "Macher Matha Diye Mung Dal (Fish Head Lentils)",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "macher-matha-diye-mung-dal-fish-head-lentils.jpg",
+    "target_path": "/images/recipes/macher-matha-diye-mung-dal-fish-head-lentils.jpg",
+    "prompt": "Professional studio food photography of Macher Matha Diye Mung Dal (Fish Head Lentils): Roasted moong dal slow cooked with spiced Rohu fish head.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 41,
+    "title": "Chingri Macher Chop (Bengali Prawn Croquettes)",
+    "cuisine": "bangladeshi",
+    "category": "snack",
+    "filename": "chingri-macher-chop-bengali-prawn-croquettes.jpg",
+    "target_path": "/images/recipes/chingri-macher-chop-bengali-prawn-croquettes.jpg",
+    "prompt": "Professional studio food photography of Chingri Macher Chop (Bengali Prawn Croquettes): Spiced minced prawn and potato croquettes breaded and fried.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 42,
+    "title": "Shahi Tukra (Old Dhaka Saffron Toast)",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "shahi-tukra-old-dhaka-saffron-toast.jpg",
+    "target_path": "/images/recipes/shahi-tukra-old-dhaka-saffron-toast.jpg",
+    "prompt": "Professional studio food photography of Shahi Tukra (Old Dhaka Saffron Toast): Ghee-fried toast soaked in rich saffron cardamom rabri.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 43,
+    "title": "Roshogolla in Cardamom Syrup",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "roshogolla-in-cardamom-syrup.jpg",
+    "target_path": "/images/recipes/roshogolla-in-cardamom-syrup.jpg",
+    "prompt": "Professional studio food photography of Roshogolla in Cardamom Syrup: Spongy chhana cottage cheese balls simmered in sugar syrup.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 44,
+    "title": "Chomchom (Tangail Style Sweet)",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "chomchom-tangail-style-sweet.jpg",
+    "target_path": "/images/recipes/chomchom-tangail-style-sweet.jpg",
+    "prompt": "Professional studio food photography of Chomchom (Tangail Style Sweet): Dense caramelized sweet coated in grated dried mawa.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 45,
+    "title": "Shemai Zorda (Sweet Dry Vermicelli)",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "shemai-zorda-sweet-dry-vermicelli.jpg",
+    "target_path": "/images/recipes/shemai-zorda-sweet-dry-vermicelli.jpg",
+    "prompt": "Professional studio food photography of Shemai Zorda (Sweet Dry Vermicelli): Roasted fine vermicelli cooked with ghee, raisins, and nuts.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 46,
+    "title": "Firni (Creamy Rice Pudding in Clay Cup)",
+    "cuisine": "bangladeshi",
+    "category": "dessert",
+    "filename": "firni-creamy-rice-pudding-in-clay-cup.jpg",
+    "target_path": "/images/recipes/firni-creamy-rice-pudding-in-clay-cup.jpg",
+    "prompt": "Professional studio food photography of Firni (Creamy Rice Pudding in Clay Cup): Ground fragrant rice simmered in whole milk with rosewater.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 47,
+    "title": "Morog Chaap (Mughlai Braised Chicken)",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "morog-chaap-mughlai-braised-chicken.jpg",
+    "target_path": "/images/recipes/morog-chaap-mughlai-braised-chicken.jpg",
+    "prompt": "Professional studio food photography of Morog Chaap (Mughlai Braised Chicken): Chicken leg quarters slow roasted in poppy-cashew gravy.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 48,
+    "title": "Beef Shikampuri Kebab",
+    "cuisine": "bangladeshi",
+    "category": "meat",
+    "filename": "beef-shikampuri-kebab.jpg",
+    "target_path": "/images/recipes/beef-shikampuri-kebab.jpg",
+    "prompt": "Professional studio food photography of Beef Shikampuri Kebab: Spiced minced beef patties stuffed with yogurt and mint.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 49,
+    "title": "Panta Ilish with Dry Chili",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "panta-ilish-with-dry-chili.jpg",
+    "target_path": "/images/recipes/panta-ilish-with-dry-chili.jpg",
+    "prompt": "Professional studio food photography of Panta Ilish with Dry Chili: Fermented rice served with crispy fried hilsa and onion slices.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 50,
+    "title": "Kakral Chingri Bhorta",
+    "cuisine": "bangladeshi",
+    "category": "seafood",
+    "filename": "kakral-chingri-bhorta.jpg",
+    "target_path": "/images/recipes/kakral-chingri-bhorta.jpg",
+    "prompt": "Professional studio food photography of Kakral Chingri Bhorta: Teasel gourd stuffed with spiced prawns and mashed with mustard oil.. authentic South Asian dining aesthetic, placed in a traditional bronze or clay kansa bowl, fresh green chilies and lemon wedge garnish, warm moody ambient lighting, 8k professional food photography, award-winning food magazine cover."
+  },
+  {
+    "id": 51,
+    "title": "Delhi Style Butter Chicken (Murgh Makhani)",
+    "cuisine": "indian",
+    "category": "meat",
+    "filename": "delhi-style-butter-chicken-murgh-makhani.jpg",
+    "target_path": "/images/recipes/delhi-style-butter-chicken-murgh-makhani.jpg",
+    "prompt": "Professional studio food photography of Delhi Style Butter Chicken (Murgh Makhani): Tandoori-charred chicken thighs simmered in a velvety, buttery tomato gravy with cream, cashew paste, and aromatic kasuri methi.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 52,
+    "title": "Hyderabadi Dum Mutton Biryani",
+    "cuisine": "indian",
+    "category": "rice",
+    "filename": "hyderabadi-dum-mutton-biryani.jpg",
+    "target_path": "/images/recipes/hyderabadi-dum-mutton-biryani.jpg",
+    "prompt": "Professional studio food photography of Hyderabadi Dum Mutton Biryani: Royal Kachhe Gosht ki Biryani: marinated raw goat meat layered with saffron-tinted basmati rice, mint, coriander, and ghee.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 53,
+    "title": "Paneer Butter Masala",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "paneer-butter-masala.jpg",
+    "target_path": "/images/recipes/paneer-butter-masala.jpg",
+    "prompt": "Professional studio food photography of Paneer Butter Masala: Soft malai paneer cubes tossed in a creamy, mildly sweet and savory onion-tomato gravy with cashew butter.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 54,
+    "title": "Classic Dal Makhani",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "classic-dal-makhani.jpg",
+    "target_path": "/images/recipes/classic-dal-makhani.jpg",
+    "prompt": "Professional studio food photography of Classic Dal Makhani: Slow-simmered whole black urad dal and kidney beans cooked overnight with butter, cream, and smoky Kashmiri spices.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 55,
+    "title": "Palak Paneer (Spinach Cottage Cheese Curry)",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "palak-paneer-spinach-cottage-cheese-curry.jpg",
+    "target_path": "/images/recipes/palak-paneer-spinach-cottage-cheese-curry.jpg",
+    "prompt": "Professional studio food photography of Palak Paneer (Spinach Cottage Cheese Curry): Vibrant green blanched spinach puree tempered with garlic, cumin, and garam masala, studded with soft paneer cubes.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 56,
+    "title": "Amritsari Chana Masala",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "amritsari-chana-masala.jpg",
+    "target_path": "/images/recipes/amritsari-chana-masala.jpg",
+    "prompt": "Professional studio food photography of Amritsari Chana Masala: Robust Punjabi chickpea curry steeped with dried pomegranate seeds (anardana), tea leaves for dark color, and warm spices.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 57,
+    "title": "Kashmiri Rogan Josh",
+    "cuisine": "indian",
+    "category": "meat",
+    "filename": "kashmiri-rogan-josh.jpg",
+    "target_path": "/images/recipes/kashmiri-rogan-josh.jpg",
+    "prompt": "Professional studio food photography of Kashmiri Rogan Josh: Tender bone-in lamb cooked in a fragrant gravy flavored with Kashmiri chilies, fennel seed powder (saunf), and dry ginger (soonth).. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 58,
+    "title": "Goan Fish Curry with Coconut & Kokum",
+    "cuisine": "indian",
+    "category": "seafood",
+    "filename": "goan-fish-curry-with-coconut-kokum.jpg",
+    "target_path": "/images/recipes/goan-fish-curry-with-coconut-kokum.jpg",
+    "prompt": "Professional studio food photography of Goan Fish Curry with Coconut & Kokum: Fresh kingfish or pomfret simmered in spicy, tangy ground coconut gravy with dried kokum and whole red Goan chilies.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 59,
+    "title": "Chicken Chettinad",
+    "cuisine": "indian",
+    "category": "meat",
+    "filename": "chicken-chettinad.jpg",
+    "target_path": "/images/recipes/chicken-chettinad.jpg",
+    "prompt": "Professional studio food photography of Chicken Chettinad: Fiery South Indian classic from Tamil Nadu: chicken simmered in freshly roasted stone-ground coconut, black pepper, and star anise.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 60,
+    "title": "Crispy Samosa with Mint & Tamarind Chutneys",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "crispy-samosa-with-mint-tamarind-chutneys.jpg",
+    "target_path": "/images/recipes/crispy-samosa-with-mint-tamarind-chutneys.jpg",
+    "prompt": "Professional studio food photography of Crispy Samosa with Mint & Tamarind Chutneys: Flaky ajwain pastry triangles packed with spiced potatoes, green peas, and cashews, deep-fried to golden perfection.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 61,
+    "title": "Malai Kofta in Creamy Cashew Gravy",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "malai-kofta-in-creamy-cashew-gravy.jpg",
+    "target_path": "/images/recipes/malai-kofta-in-creamy-cashew-gravy.jpg",
+    "prompt": "Professional studio food photography of Malai Kofta in Creamy Cashew Gravy: Fried paneer and potato dumplings in sweet cashew sauce.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 62,
+    "title": "Punjabi Rajma Masala",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "punjabi-rajma-masala.jpg",
+    "target_path": "/images/recipes/punjabi-rajma-masala.jpg",
+    "prompt": "Professional studio food photography of Punjabi Rajma Masala: Slow cooked kidney beans in thick onion tomato gravy.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 63,
+    "title": "Dal Tadka with Ghee Cumin Tempering",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "dal-tadka-with-ghee-cumin-tempering.jpg",
+    "target_path": "/images/recipes/dal-tadka-with-ghee-cumin-tempering.jpg",
+    "prompt": "Professional studio food photography of Dal Tadka with Ghee Cumin Tempering: Yellow toor dal finished with sizzled garlic and cumin.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 64,
+    "title": "Aloo Gobi Matar",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "aloo-gobi-matar.jpg",
+    "target_path": "/images/recipes/aloo-gobi-matar.jpg",
+    "prompt": "Professional studio food photography of Aloo Gobi Matar: Potatoes, cauliflower, and peas spiced with ginger and cumin.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 65,
+    "title": "Lamb Vindaloo (Goan Fiery Stew)",
+    "cuisine": "indian",
+    "category": "meat",
+    "filename": "lamb-vindaloo-goan-fiery-stew.jpg",
+    "target_path": "/images/recipes/lamb-vindaloo-goan-fiery-stew.jpg",
+    "prompt": "Professional studio food photography of Lamb Vindaloo (Goan Fiery Stew): Tender lamb braised in vinegar, garlic, and red chilies.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 66,
+    "title": "Masala Dosa with Sambar & Chutney",
+    "cuisine": "indian",
+    "category": "breakfast",
+    "filename": "masala-dosa-with-sambar-chutney.jpg",
+    "target_path": "/images/recipes/masala-dosa-with-sambar-chutney.jpg",
+    "prompt": "Professional studio food photography of Masala Dosa with Sambar & Chutney: Crispy fermented rice-lentil crepe stuffed with potato masala.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 67,
+    "title": "Steamed Idli with Coconut Chutney",
+    "cuisine": "indian",
+    "category": "breakfast",
+    "filename": "steamed-idli-with-coconut-chutney.jpg",
+    "target_path": "/images/recipes/steamed-idli-with-coconut-chutney.jpg",
+    "prompt": "Professional studio food photography of Steamed Idli with Coconut Chutney: Fluffy steamed fermented rice and black gram cakes.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 68,
+    "title": "Crispy Medu Vada",
+    "cuisine": "indian",
+    "category": "breakfast",
+    "filename": "crispy-medu-vada.jpg",
+    "target_path": "/images/recipes/crispy-medu-vada.jpg",
+    "prompt": "Professional studio food photography of Crispy Medu Vada: Crispy lentil donuts spiced with ginger, curry leaves, and pepper.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 69,
+    "title": "Smoky Punjabi Baingan Bharta",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "smoky-punjabi-baingan-bharta.jpg",
+    "target_path": "/images/recipes/smoky-punjabi-baingan-bharta.jpg",
+    "prompt": "Professional studio food photography of Smoky Punjabi Baingan Bharta: Fire-roasted eggplant mashed with tomatoes, peas, and onions.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 70,
+    "title": "Chicken 65 (Crispy Spiced Bites)",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "chicken-65-crispy-spiced-bites.jpg",
+    "target_path": "/images/recipes/chicken-65-crispy-spiced-bites.jpg",
+    "prompt": "Professional studio food photography of Chicken 65 (Crispy Spiced Bites): Crispy deep-fried chicken tossed with curry leaves and yogurt.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 71,
+    "title": "Kadai Paneer with Bell Peppers",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "kadai-paneer-with-bell-peppers.jpg",
+    "target_path": "/images/recipes/kadai-paneer-with-bell-peppers.jpg",
+    "prompt": "Professional studio food photography of Kadai Paneer with Bell Peppers: Paneer cooked with freshly pounded coriander and red chilies.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 72,
+    "title": "Tandoori Paneer Tikka",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "tandoori-paneer-tikka.jpg",
+    "target_path": "/images/recipes/tandoori-paneer-tikka.jpg",
+    "prompt": "Professional studio food photography of Tandoori Paneer Tikka: Charred paneer cubes marinated in spiced hung curd.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 73,
+    "title": "Bhindi Masala (Spiced Okra)",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "bhindi-masala-spiced-okra.jpg",
+    "target_path": "/images/recipes/bhindi-masala-spiced-okra.jpg",
+    "prompt": "Professional studio food photography of Bhindi Masala (Spiced Okra): Crisp stir-fried ladyfinger tossed with onions and amchur.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 74,
+    "title": "Fragrant Vegetable Pulao",
+    "cuisine": "indian",
+    "category": "rice",
+    "filename": "fragrant-vegetable-pulao.jpg",
+    "target_path": "/images/recipes/fragrant-vegetable-pulao.jpg",
+    "prompt": "Professional studio food photography of Fragrant Vegetable Pulao: Basmati rice cooked with whole spices and mixed vegetables.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 75,
+    "title": "Jeera Rice with Ghee",
+    "cuisine": "indian",
+    "category": "rice",
+    "filename": "jeera-rice-with-ghee.jpg",
+    "target_path": "/images/recipes/jeera-rice-with-ghee.jpg",
+    "prompt": "Professional studio food photography of Jeera Rice with Ghee: Aromatic basmati rice tempered with cumin seeds and ghee.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 76,
+    "title": "Garlic Butter Naan",
+    "cuisine": "indian",
+    "category": "bread",
+    "filename": "garlic-butter-naan.jpg",
+    "target_path": "/images/recipes/garlic-butter-naan.jpg",
+    "prompt": "Professional studio food photography of Garlic Butter Naan: Pillowy tandoor-style flatbread brushed with garlic butter.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 77,
+    "title": "Chole Bhature (Fluffy Puffed Bread)",
+    "cuisine": "indian",
+    "category": "breakfast",
+    "filename": "chole-bhature-fluffy-puffed-bread.jpg",
+    "target_path": "/images/recipes/chole-bhature-fluffy-puffed-bread.jpg",
+    "prompt": "Professional studio food photography of Chole Bhature (Fluffy Puffed Bread): Deep fried puffed bread served with spicy chickpea curry.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 78,
+    "title": "Mumbai Pav Bhaji",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "mumbai-pav-bhaji.jpg",
+    "target_path": "/images/recipes/mumbai-pav-bhaji.jpg",
+    "prompt": "Professional studio food photography of Mumbai Pav Bhaji: Mashed spiced vegetable curry served with buttered toasted buns.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 79,
+    "title": "Vada Pav with Garlic Chutney",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "vada-pav-with-garlic-chutney.jpg",
+    "target_path": "/images/recipes/vada-pav-with-garlic-chutney.jpg",
+    "prompt": "Professional studio food photography of Vada Pav with Garlic Chutney: Spicy potato dumpling inside a soft bun with dry garlic chutney.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 80,
+    "title": "Pani Puri with Spicy Mint Water",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "pani-puri-with-spicy-mint-water.jpg",
+    "target_path": "/images/recipes/pani-puri-with-spicy-mint-water.jpg",
+    "prompt": "Professional studio food photography of Pani Puri with Spicy Mint Water: Crisp hollow puris filled with potatoes and chilled spiced water.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 81,
+    "title": "Bhel Puri Street Style",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "bhel-puri-street-style.jpg",
+    "target_path": "/images/recipes/bhel-puri-street-style.jpg",
+    "prompt": "Professional studio food photography of Bhel Puri Street Style: Puffed rice tossed with chutneys, onions, and sev.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 82,
+    "title": "Lucknowi Chicken Dum Biryani",
+    "cuisine": "indian",
+    "category": "rice",
+    "filename": "lucknowi-chicken-dum-biryani.jpg",
+    "target_path": "/images/recipes/lucknowi-chicken-dum-biryani.jpg",
+    "prompt": "Professional studio food photography of Lucknowi Chicken Dum Biryani: Awadhi chicken biryani cooked with fragrant saffron stock.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 83,
+    "title": "Keema Matar (Spiced Minced Lamb)",
+    "cuisine": "indian",
+    "category": "meat",
+    "filename": "keema-matar-spiced-minced-lamb.jpg",
+    "target_path": "/images/recipes/keema-matar-spiced-minced-lamb.jpg",
+    "prompt": "Professional studio food photography of Keema Matar (Spiced Minced Lamb): Minced lamb and green peas simmered with warming spices.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 84,
+    "title": "Methi Malai Matar",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "methi-malai-matar.jpg",
+    "target_path": "/images/recipes/methi-malai-matar.jpg",
+    "prompt": "Professional studio food photography of Methi Malai Matar: Fresh fenugreek leaves and green peas in rich cream sauce.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 85,
+    "title": "Fish Amritsari",
+    "cuisine": "indian",
+    "category": "seafood",
+    "filename": "fish-amritsari.jpg",
+    "target_path": "/images/recipes/fish-amritsari.jpg",
+    "prompt": "Professional studio food photography of Fish Amritsari: Crispy gram-flour battered fried fish infused with ajwain.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 86,
+    "title": "Tandoori Roast Chicken",
+    "cuisine": "indian",
+    "category": "meat",
+    "filename": "tandoori-roast-chicken.jpg",
+    "target_path": "/images/recipes/tandoori-roast-chicken.jpg",
+    "prompt": "Professional studio food photography of Tandoori Roast Chicken: Whole chicken marinated in spiced yogurt and roasted till charred.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 87,
+    "title": "Kerala Malabar Prawn Curry",
+    "cuisine": "indian",
+    "category": "seafood",
+    "filename": "kerala-malabar-prawn-curry.jpg",
+    "target_path": "/images/recipes/kerala-malabar-prawn-curry.jpg",
+    "prompt": "Professional studio food photography of Kerala Malabar Prawn Curry: Prawns cooked with coconut milk, tamarind, and curry leaves.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 88,
+    "title": "Appam with Vegetable Coconut Stew",
+    "cuisine": "indian",
+    "category": "breakfast",
+    "filename": "appam-with-vegetable-coconut-stew.jpg",
+    "target_path": "/images/recipes/appam-with-vegetable-coconut-stew.jpg",
+    "prompt": "Professional studio food photography of Appam with Vegetable Coconut Stew: Lacy fermented hoppers served with creamy vegetable stew.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 89,
+    "title": "South Indian Lemon Rice",
+    "cuisine": "indian",
+    "category": "rice",
+    "filename": "south-indian-lemon-rice.jpg",
+    "target_path": "/images/recipes/south-indian-lemon-rice.jpg",
+    "prompt": "Professional studio food photography of South Indian Lemon Rice: Rice tempered with mustard seeds, peanuts, turmeric, and lemon.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 90,
+    "title": "Karnataka Bisi Bele Bath",
+    "cuisine": "indian",
+    "category": "rice",
+    "filename": "karnataka-bisi-bele-bath.jpg",
+    "target_path": "/images/recipes/karnataka-bisi-bele-bath.jpg",
+    "prompt": "Professional studio food photography of Karnataka Bisi Bele Bath: Hot lentil and rice dish packed with tamarind and vegetables.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 91,
+    "title": "Kashmiri Dum Aloo",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "kashmiri-dum-aloo.jpg",
+    "target_path": "/images/recipes/kashmiri-dum-aloo.jpg",
+    "prompt": "Professional studio food photography of Kashmiri Dum Aloo: Baby potatoes deep-fried and simmered in fennel-yogurt gravy.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 92,
+    "title": "Shahi Paneer in White Gravy",
+    "cuisine": "indian",
+    "category": "vegetarian",
+    "filename": "shahi-paneer-in-white-gravy.jpg",
+    "target_path": "/images/recipes/shahi-paneer-in-white-gravy.jpg",
+    "prompt": "Professional studio food photography of Shahi Paneer in White Gravy: Paneer cubes in rich almond, cashew, and melon seed sauce.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 93,
+    "title": "Warm Gulab Jamun in Rose Syrup",
+    "cuisine": "indian",
+    "category": "dessert",
+    "filename": "warm-gulab-jamun-in-rose-syrup.jpg",
+    "target_path": "/images/recipes/warm-gulab-jamun-in-rose-syrup.jpg",
+    "prompt": "Professional studio food photography of Warm Gulab Jamun in Rose Syrup: Deep-fried milk dumplings soaked in cardamom rose syrup.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 94,
+    "title": "Gajar Ka Halwa with Ghee & Nuts",
+    "cuisine": "indian",
+    "category": "dessert",
+    "filename": "gajar-ka-halwa-with-ghee-nuts.jpg",
+    "target_path": "/images/recipes/gajar-ka-halwa-with-ghee-nuts.jpg",
+    "prompt": "Professional studio food photography of Gajar Ka Halwa with Ghee & Nuts: Grated red carrots slow cooked with milk, khoya, and ghee.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 95,
+    "title": "Rasmalai in Saffron Milk",
+    "cuisine": "indian",
+    "category": "dessert",
+    "filename": "rasmalai-in-saffron-milk.jpg",
+    "target_path": "/images/recipes/rasmalai-in-saffron-milk.jpg",
+    "prompt": "Professional studio food photography of Rasmalai in Saffron Milk: Soft cottage cheese patties soaked in thickened saffron milk.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 96,
+    "title": "Kaju Katli (Cashew Fudge)",
+    "cuisine": "indian",
+    "category": "dessert",
+    "filename": "kaju-katli-cashew-fudge.jpg",
+    "target_path": "/images/recipes/kaju-katli-cashew-fudge.jpg",
+    "prompt": "Professional studio food photography of Kaju Katli (Cashew Fudge): Diamond-shaped cashew nut fudge finished with silver leaf.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 97,
+    "title": "Mango Lassi Smoothie",
+    "cuisine": "indian",
+    "category": "drinks",
+    "filename": "mango-lassi-smoothie.jpg",
+    "target_path": "/images/recipes/mango-lassi-smoothie.jpg",
+    "prompt": "Professional studio food photography of Mango Lassi Smoothie: Chilled yogurt blended with sweet Alphonso mango pulp and cardamom.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 98,
+    "title": "Classic Cardamom Kheer",
+    "cuisine": "indian",
+    "category": "dessert",
+    "filename": "classic-cardamom-kheer.jpg",
+    "target_path": "/images/recipes/classic-cardamom-kheer.jpg",
+    "prompt": "Professional studio food photography of Classic Cardamom Kheer: Rice pudding slow simmered with milk, sugar, and almonds.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 99,
+    "title": "Egg Roast Malabar Style",
+    "cuisine": "indian",
+    "category": "breakfast",
+    "filename": "egg-roast-malabar-style.jpg",
+    "target_path": "/images/recipes/egg-roast-malabar-style.jpg",
+    "prompt": "Professional studio food photography of Egg Roast Malabar Style: Hard-boiled eggs tossed in thick caramelized onion tomato masala.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 100,
+    "title": "Chicken Tikka Skewers",
+    "cuisine": "indian",
+    "category": "snack",
+    "filename": "chicken-tikka-skewers.jpg",
+    "target_path": "/images/recipes/chicken-tikka-skewers.jpg",
+    "prompt": "Professional studio food photography of Chicken Tikka Skewers: Juicy boneless chicken chunks marinated in tandoori spices.. rich royal Indian culinary presentation, copper handi or brass serving dish, garnished with fresh cilantro and julienned ginger, warm golden lighting, high-end restaurant photography, 8k resolution, crisp texture."
+  },
+  {
+    "id": 101,
+    "title": "Creamy Tuscan Garlic Pasta",
+    "cuisine": "western",
+    "category": "pasta",
+    "filename": "creamy-tuscan-garlic-pasta.jpg",
+    "target_path": "/images/recipes/creamy-tuscan-garlic-pasta.jpg",
+    "prompt": "Professional studio food photography of Creamy Tuscan Garlic Pasta: A rich, restaurant-quality pasta with sun-dried tomatoes, wilted baby spinach, and a velvety parmesan garlic cream sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 102,
+    "title": "Pan-Seared Honey Garlic Salmon",
+    "cuisine": "western",
+    "category": "seafood",
+    "filename": "pan-seared-honey-garlic-salmon.jpg",
+    "target_path": "/images/recipes/pan-seared-honey-garlic-salmon.jpg",
+    "prompt": "Professional studio food photography of Pan-Seared Honey Garlic Salmon: Crispy skin salmon fillets pan-seared to medium-rare, glazed with a sticky, caramelized honey, garlic, and soy reduction.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 103,
+    "title": "Authentic Roman Spaghetti Carbonara",
+    "cuisine": "western",
+    "category": "pasta",
+    "filename": "authentic-roman-spaghetti-carbonara.jpg",
+    "target_path": "/images/recipes/authentic-roman-spaghetti-carbonara.jpg",
+    "prompt": "Professional studio food photography of Authentic Roman Spaghetti Carbonara: True Roman carbonara made with crispy guanciale, fresh farm egg yolks, aged Pecorino Romano cheese, and coarse black pepper (no cream).. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 104,
+    "title": "Classic French Beef Bourguignon",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "classic-french-beef-bourguignon.jpg",
+    "target_path": "/images/recipes/classic-french-beef-bourguignon.jpg",
+    "prompt": "Professional studio food photography of Classic French Beef Bourguignon: Julia Child inspired burgundy beef stew braised in dry red wine, beef stock, carrots, pearl onions, and sautéed cremini mushrooms.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 105,
+    "title": "Pan-Seared Ribeye Steak with Garlic Herb Butter",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "pan-seared-ribeye-steak-with-garlic-herb-butter.jpg",
+    "target_path": "/images/recipes/pan-seared-ribeye-steak-with-garlic-herb-butter.jpg",
+    "prompt": "Professional studio food photography of Pan-Seared Ribeye Steak with Garlic Herb Butter: Thick-cut prime ribeye steak seared in a smoking-hot cast iron skillet and basted with foaming rosemary-thyme garlic butter.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 106,
+    "title": "French Onion Soup with Gruyère Crostini",
+    "cuisine": "western",
+    "category": "soup",
+    "filename": "french-onion-soup-with-gruy-re-crostini.jpg",
+    "target_path": "/images/recipes/french-onion-soup-with-gruy-re-crostini.jpg",
+    "prompt": "Professional studio food photography of French Onion Soup with Gruyère Crostini: Sweet deeply caramelized yellow onions simmered in rich beef broth, topped with toasted French baguette and bubbling broiled Gruyère.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 107,
+    "title": "New England Clam Chowder",
+    "cuisine": "western",
+    "category": "soup",
+    "filename": "new-england-clam-chowder.jpg",
+    "target_path": "/images/recipes/new-england-clam-chowder.jpg",
+    "prompt": "Professional studio food photography of New England Clam Chowder: Hearty East Coast classic with fresh tender clams, crisp bacon lardons, diced Yukon gold potatoes, and rich cream broth.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 108,
+    "title": "Classic Smash Cheeseburger with Secret Sauce",
+    "cuisine": "western",
+    "category": "sandwich",
+    "filename": "classic-smash-cheeseburger-with-secret-sauce.jpg",
+    "target_path": "/images/recipes/classic-smash-cheeseburger-with-secret-sauce.jpg",
+    "prompt": "Professional studio food photography of Classic Smash Cheeseburger with Secret Sauce: Crispy lacy-edged 80/20 beef patties smashed paper-thin on a screaming hot griddle, melted American cheese, and brioche bun.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 109,
+    "title": "Chicken Parmigiana (Pollo alla Parmigiana)",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "chicken-parmigiana-pollo-alla-parmigiana.jpg",
+    "target_path": "/images/recipes/chicken-parmigiana-pollo-alla-parmigiana.jpg",
+    "prompt": "Professional studio food photography of Chicken Parmigiana (Pollo alla Parmigiana): Crispy golden breaded chicken cutlets smothered in slow-cooked san marzano marinara, fresh mozzarella, and grated parmesan.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 110,
+    "title": "Creamy Wild Mushroom Risotto",
+    "cuisine": "western",
+    "category": "rice",
+    "filename": "creamy-wild-mushroom-risotto.jpg",
+    "target_path": "/images/recipes/creamy-wild-mushroom-risotto.jpg",
+    "prompt": "Professional studio food photography of Creamy Wild Mushroom Risotto: Carnaroli arborio rice slowly coaxed with warm vegetable stock, butter-sautéed wild porcini mushrooms, white wine, and Parmigiano.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 111,
+    "title": "Traditional Beef Lasagna Bolognese",
+    "cuisine": "western",
+    "category": "pasta",
+    "filename": "traditional-beef-lasagna-bolognese.jpg",
+    "target_path": "/images/recipes/traditional-beef-lasagna-bolognese.jpg",
+    "prompt": "Professional studio food photography of Traditional Beef Lasagna Bolognese: Layered pasta sheets with rich beef ragù and creamy béchamel.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 112,
+    "title": "Fettuccine Alfredo with Garlic",
+    "cuisine": "western",
+    "category": "pasta",
+    "filename": "fettuccine-alfredo-with-garlic.jpg",
+    "target_path": "/images/recipes/fettuccine-alfredo-with-garlic.jpg",
+    "prompt": "Professional studio food photography of Fettuccine Alfredo with Garlic: Egg fettuccine tossed in real butter and Parmigiano-Reggiano.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 113,
+    "title": "Spaghetti Bolognese (Slow Simmered)",
+    "cuisine": "western",
+    "category": "pasta",
+    "filename": "spaghetti-bolognese-slow-simmered.jpg",
+    "target_path": "/images/recipes/spaghetti-bolognese-slow-simmered.jpg",
+    "prompt": "Professional studio food photography of Spaghetti Bolognese (Slow Simmered): Classic Italian meat sauce slow-cooked with tomatoes and red wine.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 114,
+    "title": "Provençal Ratatouille Bake",
+    "cuisine": "western",
+    "category": "vegetarian",
+    "filename": "proven-al-ratatouille-bake.jpg",
+    "target_path": "/images/recipes/proven-al-ratatouille-bake.jpg",
+    "prompt": "Professional studio food photography of Provençal Ratatouille Bake: Thinly sliced zucchini, eggplant, and tomatoes baked over pepper sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 115,
+    "title": "British Shepherd’s Pie (Minced Lamb)",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "british-shepherds-pie-minced-lamb.jpg",
+    "target_path": "/images/recipes/british-shepherds-pie-minced-lamb.jpg",
+    "prompt": "Professional studio food photography of British Shepherd’s Pie (Minced Lamb): Savory lamb and peas covered with golden piped mashed potatoes.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 116,
+    "title": "Hearty English Cottage Pie (Beef)",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "hearty-english-cottage-pie-beef.jpg",
+    "target_path": "/images/recipes/hearty-english-cottage-pie-beef.jpg",
+    "prompt": "Professional studio food photography of Hearty English Cottage Pie (Beef): Ground beef stew baked under a cheddar mashed potato crust.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 117,
+    "title": "Crispy Beer-Battered Fish and Chips",
+    "cuisine": "western",
+    "category": "seafood",
+    "filename": "crispy-beer-battered-fish-and-chips.jpg",
+    "target_path": "/images/recipes/crispy-beer-battered-fish-and-chips.jpg",
+    "prompt": "Professional studio food photography of Crispy Beer-Battered Fish and Chips: Golden battered Atlantic cod with homemade tartar sauce and chips.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 118,
+    "title": "Chicken Caesar Salad with Garlic Croutons",
+    "cuisine": "western",
+    "category": "salad",
+    "filename": "chicken-caesar-salad-with-garlic-croutons.jpg",
+    "target_path": "/images/recipes/chicken-caesar-salad-with-garlic-croutons.jpg",
+    "prompt": "Professional studio food photography of Chicken Caesar Salad with Garlic Croutons: Crisp romaine with grilled chicken, parmesan, and creamy dressing.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 119,
+    "title": "Neapolitan Margherita Pizza",
+    "cuisine": "western",
+    "category": "pizza",
+    "filename": "neapolitan-margherita-pizza.jpg",
+    "target_path": "/images/recipes/neapolitan-margherita-pizza.jpg",
+    "prompt": "Professional studio food photography of Neapolitan Margherita Pizza: Wood-fired style dough with San Marzano tomatoes, fresh mozzarella, and basil.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 120,
+    "title": "Pepperoni & Hot Honey Pizza",
+    "cuisine": "western",
+    "category": "pizza",
+    "filename": "pepperoni-hot-honey-pizza.jpg",
+    "target_path": "/images/recipes/pepperoni-hot-honey-pizza.jpg",
+    "prompt": "Professional studio food photography of Pepperoni & Hot Honey Pizza: Spicy cupped pepperoni drizzled with chili-infused warm honey.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 121,
+    "title": "Classic Beef Wellington",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "classic-beef-wellington.jpg",
+    "target_path": "/images/recipes/classic-beef-wellington.jpg",
+    "prompt": "Professional studio food photography of Classic Beef Wellington: Tenderloin wrapped in mushroom duxelles, prosciutto, and puff pastry.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 122,
+    "title": "Pan-Seared Sea Bass with Lemon Capers",
+    "cuisine": "western",
+    "category": "seafood",
+    "filename": "pan-seared-sea-bass-with-lemon-capers.jpg",
+    "target_path": "/images/recipes/pan-seared-sea-bass-with-lemon-capers.jpg",
+    "prompt": "Professional studio food photography of Pan-Seared Sea Bass with Lemon Capers: Crispy skin sea bass finished with white wine lemon caper sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 123,
+    "title": "Spanish Seafood Paella with Saffron",
+    "cuisine": "western",
+    "category": "rice",
+    "filename": "spanish-seafood-paella-with-saffron.jpg",
+    "target_path": "/images/recipes/spanish-seafood-paella-with-saffron.jpg",
+    "prompt": "Professional studio food photography of Spanish Seafood Paella with Saffron: Bomba rice cooked with shrimp, mussels, calamari, and saffron.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 124,
+    "title": "Silky Lobster Bisque with Sherry",
+    "cuisine": "western",
+    "category": "soup",
+    "filename": "silky-lobster-bisque-with-sherry.jpg",
+    "target_path": "/images/recipes/silky-lobster-bisque-with-sherry.jpg",
+    "prompt": "Professional studio food photography of Silky Lobster Bisque with Sherry: Velvety soup crafted from roasted lobster shells and heavy cream.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 125,
+    "title": "Garlic Butter Shrimp Scampi",
+    "cuisine": "western",
+    "category": "seafood",
+    "filename": "garlic-butter-shrimp-scampi.jpg",
+    "target_path": "/images/recipes/garlic-butter-shrimp-scampi.jpg",
+    "prompt": "Professional studio food photography of Garlic Butter Shrimp Scampi: Jumbo shrimp sautéed in butter, white wine, garlic, and fresh parsley.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 126,
+    "title": "Barbecue Glazed Baby Back Ribs",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "barbecue-glazed-baby-back-ribs.jpg",
+    "target_path": "/images/recipes/barbecue-glazed-baby-back-ribs.jpg",
+    "prompt": "Professional studio food photography of Barbecue Glazed Baby Back Ribs: Fall-off-the-bone tender ribs brushed with sweet and smoky BBQ sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 127,
+    "title": "Homestyle Chicken Pot Pie",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "homestyle-chicken-pot-pie.jpg",
+    "target_path": "/images/recipes/homestyle-chicken-pot-pie.jpg",
+    "prompt": "Professional studio food photography of Homestyle Chicken Pot Pie: Tender chicken and garden vegetables under flaky golden puff pastry.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 128,
+    "title": "Beef Stroganoff over Buttered Egg Noodles",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "beef-stroganoff-over-buttered-egg-noodles.jpg",
+    "target_path": "/images/recipes/beef-stroganoff-over-buttered-egg-noodles.jpg",
+    "prompt": "Professional studio food photography of Beef Stroganoff over Buttered Egg Noodles: Seared beef sirloin strips in creamy mushroom sour cream sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 129,
+    "title": "Eggs Benedict with Velvety Hollandaise",
+    "cuisine": "western",
+    "category": "breakfast",
+    "filename": "eggs-benedict-with-velvety-hollandaise.jpg",
+    "target_path": "/images/recipes/eggs-benedict-with-velvety-hollandaise.jpg",
+    "prompt": "Professional studio food photography of Eggs Benedict with Velvety Hollandaise: Poached eggs over Canadian bacon and toasted English muffins.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 130,
+    "title": "Greek Village Salad with Kalamata & Feta",
+    "cuisine": "western",
+    "category": "salad",
+    "filename": "greek-village-salad-with-kalamata-feta.jpg",
+    "target_path": "/images/recipes/greek-village-salad-with-kalamata-feta.jpg",
+    "prompt": "Professional studio food photography of Greek Village Salad with Kalamata & Feta: Crisp cucumbers, vine tomatoes, red onion, olives, and feta block.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 131,
+    "title": "Caprese Salad with Aged Balsamic Glaze",
+    "cuisine": "western",
+    "category": "salad",
+    "filename": "caprese-salad-with-aged-balsamic-glaze.jpg",
+    "target_path": "/images/recipes/caprese-salad-with-aged-balsamic-glaze.jpg",
+    "prompt": "Professional studio food photography of Caprese Salad with Aged Balsamic Glaze: Ripe heirloom tomatoes, fresh mozzarella bufala, and sweet basil.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 132,
+    "title": "Velvety Roasted Butternut Squash Soup",
+    "cuisine": "western",
+    "category": "soup",
+    "filename": "velvety-roasted-butternut-squash-soup.jpg",
+    "target_path": "/images/recipes/velvety-roasted-butternut-squash-soup.jpg",
+    "prompt": "Professional studio food photography of Velvety Roasted Butternut Squash Soup: Caramelized winter squash puréed with nutmeg and coconut cream.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 133,
+    "title": "Italian Minestrone with Cannellini Beans",
+    "cuisine": "western",
+    "category": "soup",
+    "filename": "italian-minestrone-with-cannellini-beans.jpg",
+    "target_path": "/images/recipes/italian-minestrone-with-cannellini-beans.jpg",
+    "prompt": "Professional studio food photography of Italian Minestrone with Cannellini Beans: Rich vegetable soup with Tuscan kale, white beans, and ditalini pasta.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 134,
+    "title": "Grilled Salmon with Steamed Asparagus",
+    "cuisine": "western",
+    "category": "seafood",
+    "filename": "grilled-salmon-with-steamed-asparagus.jpg",
+    "target_path": "/images/recipes/grilled-salmon-with-steamed-asparagus.jpg",
+    "prompt": "Professional studio food photography of Grilled Salmon with Steamed Asparagus: Char-grilled salmon fillet served with lemon herb hollandaise.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 135,
+    "title": "Swedish Meatballs with Lingonberry Jam",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "swedish-meatballs-with-lingonberry-jam.jpg",
+    "target_path": "/images/recipes/swedish-meatballs-with-lingonberry-jam.jpg",
+    "prompt": "Professional studio food photography of Swedish Meatballs with Lingonberry Jam: Tender spiced pork-beef meatballs in velvety brown gravy.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 136,
+    "title": "Crispy Calamari Fritti with Marinara",
+    "cuisine": "western",
+    "category": "snack",
+    "filename": "crispy-calamari-fritti-with-marinara.jpg",
+    "target_path": "/images/recipes/crispy-calamari-fritti-with-marinara.jpg",
+    "prompt": "Professional studio food photography of Crispy Calamari Fritti with Marinara: Flash-fried tender squid rings served with lemon wedges and sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 137,
+    "title": "Shakshuka with Crumbled Feta",
+    "cuisine": "western",
+    "category": "breakfast",
+    "filename": "shakshuka-with-crumbled-feta.jpg",
+    "target_path": "/images/recipes/shakshuka-with-crumbled-feta.jpg",
+    "prompt": "Professional studio food photography of Shakshuka with Crumbled Feta: Poached eggs in spiced smoky bell pepper and tomato reduction.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 138,
+    "title": "Roasted Lemon Rosemary Whole Chicken",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "roasted-lemon-rosemary-whole-chicken.jpg",
+    "target_path": "/images/recipes/roasted-lemon-rosemary-whole-chicken.jpg",
+    "prompt": "Professional studio food photography of Roasted Lemon Rosemary Whole Chicken: Crispy skin herb roasted chicken stuffed with garlic and lemon.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 139,
+    "title": "Classic Chicken Cordon Bleu",
+    "cuisine": "western",
+    "category": "meat",
+    "filename": "classic-chicken-cordon-bleu.jpg",
+    "target_path": "/images/recipes/classic-chicken-cordon-bleu.jpg",
+    "prompt": "Professional studio food photography of Classic Chicken Cordon Bleu: Breaded cutlets rolled with Swiss cheese and smoked ham.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 140,
+    "title": "Smoky Pulled Pork Sliders",
+    "cuisine": "western",
+    "category": "sandwich",
+    "filename": "smoky-pulled-pork-sliders.jpg",
+    "target_path": "/images/recipes/smoky-pulled-pork-sliders.jpg",
+    "prompt": "Professional studio food photography of Smoky Pulled Pork Sliders: Slow cooked pork shoulder shredded and tossed in tangy sauce.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 141,
+    "title": "Warm Spinach and Artichoke Dip",
+    "cuisine": "western",
+    "category": "snack",
+    "filename": "warm-spinach-and-artichoke-dip.jpg",
+    "target_path": "/images/recipes/warm-spinach-and-artichoke-dip.jpg",
+    "prompt": "Professional studio food photography of Warm Spinach and Artichoke Dip: Baked bubbling blend of cream cheese, parmesan, and artichoke hearts.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 142,
+    "title": "Linguine alle Vongole (Clam Pasta)",
+    "cuisine": "western",
+    "category": "pasta",
+    "filename": "linguine-alle-vongole-clam-pasta.jpg",
+    "target_path": "/images/recipes/linguine-alle-vongole-clam-pasta.jpg",
+    "prompt": "Professional studio food photography of Linguine alle Vongole (Clam Pasta): Linguine tossed with sweet littleneck clams, white wine, and parsley.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 143,
+    "title": "French Crêpes with Chantilly Cream",
+    "cuisine": "western",
+    "category": "breakfast",
+    "filename": "french-cr-pes-with-chantilly-cream.jpg",
+    "target_path": "/images/recipes/french-cr-pes-with-chantilly-cream.jpg",
+    "prompt": "Professional studio food photography of French Crêpes with Chantilly Cream: Ultra-thin buttery crepes dusted with powdered sugar and berries.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 144,
+    "title": "Belgian Buttermilk Waffles",
+    "cuisine": "western",
+    "category": "breakfast",
+    "filename": "belgian-buttermilk-waffles.jpg",
+    "target_path": "/images/recipes/belgian-buttermilk-waffles.jpg",
+    "prompt": "Professional studio food photography of Belgian Buttermilk Waffles: Crisp deep-pocket waffles served with salted maple butter.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 145,
+    "title": "New York Baked Cheesecake",
+    "cuisine": "western",
+    "category": "dessert",
+    "filename": "new-york-baked-cheesecake.jpg",
+    "target_path": "/images/recipes/new-york-baked-cheesecake.jpg",
+    "prompt": "Professional studio food photography of New York Baked Cheesecake: Dense, velvety graham cracker crust cheesecake with strawberry glaze.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 146,
+    "title": "Classic Espresso Tiramisu",
+    "cuisine": "western",
+    "category": "dessert",
+    "filename": "classic-espresso-tiramisu.jpg",
+    "target_path": "/images/recipes/classic-espresso-tiramisu.jpg",
+    "prompt": "Professional studio food photography of Classic Espresso Tiramisu: Ladyfingers dipped in espresso, layered with whipped mascarpone cream.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 147,
+    "title": "Molten Chocolate Lava Cake",
+    "cuisine": "western",
+    "category": "dessert",
+    "filename": "molten-chocolate-lava-cake.jpg",
+    "target_path": "/images/recipes/molten-chocolate-lava-cake.jpg",
+    "prompt": "Professional studio food photography of Molten Chocolate Lava Cake: Warm dark chocolate cake with an oozing liquid ganache center.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 148,
+    "title": "Caramelized Apple Tarte Tatin",
+    "cuisine": "western",
+    "category": "dessert",
+    "filename": "caramelized-apple-tarte-tatin.jpg",
+    "target_path": "/images/recipes/caramelized-apple-tarte-tatin.jpg",
+    "prompt": "Professional studio food photography of Caramelized Apple Tarte Tatin: Upside-down caramelized pastry made with tender glazed apples.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 149,
+    "title": "Vanilla Bean Crème Brûlée",
+    "cuisine": "western",
+    "category": "dessert",
+    "filename": "vanilla-bean-cr-me-br-l-e.jpg",
+    "target_path": "/images/recipes/vanilla-bean-cr-me-br-l-e.jpg",
+    "prompt": "Professional studio food photography of Vanilla Bean Crème Brûlée: Rich custard base topped with a brittle layer of torched caramel.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  },
+  {
+    "id": 150,
+    "title": "Avocado Toast with Poached Egg",
+    "cuisine": "western",
+    "category": "breakfast",
+    "filename": "avocado-toast-with-poached-egg.jpg",
+    "target_path": "/images/recipes/avocado-toast-with-poached-egg.jpg",
+    "prompt": "Professional studio food photography of Avocado Toast with Poached Egg: Toasted sourdough mashed with avocado, chili flakes, and soft egg.. modern contemporary fine-dining presentation, minimalist slate or white stoneware platter, artistic herb garnish, soft studio diffuse lighting, food stylist editorial shot, highly detailed, 8k."
+  }
+]
