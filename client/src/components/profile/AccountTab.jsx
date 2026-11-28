@@ -213,35 +213,37 @@ export default function AccountTab({ user, onUpdate, saving }) {
           {t.account?.title || 'Account & Personal Info'}
         </h3>
 
-        <div>
-          <label className="block text-xs font-medium text-gray-600 dark:text-neutral-300 mb-1.5">
-            {t.account?.fullName || 'Full Name'}
-          </label>
-          <input
-            type="text"
-            required
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder={t.account?.namePlaceholder || (language === 'bn' ? 'আপনার পূর্ণ নাম লিখুন' : 'Enter your full name')}
-            className="w-full text-sm px-3.5 py-2.5 rounded-xl bg-softgray dark:bg-neutral-800/80 border border-transparent focus:border-terracotta dark:focus:border-terracotta focus:bg-white dark:focus:bg-neutral-900 outline-none text-charcoal dark:text-white transition-all"
-          />
-        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label className="block text-xs font-medium text-gray-600 dark:text-neutral-300 mb-1.5">
+              {t.account?.fullName || 'Full Name'}
+            </label>
+            <input
+              type="text"
+              required
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder={t.account?.namePlaceholder || (language === 'bn' ? 'আপনার পূর্ণ নাম লিখুন' : 'Enter your full name')}
+              className="w-full text-sm px-3.5 py-2.5 rounded-xl bg-softgray dark:bg-neutral-800/80 border border-transparent focus:border-terracotta dark:focus:border-terracotta focus:bg-white dark:focus:bg-neutral-900 outline-none text-charcoal dark:text-white transition-all"
+            />
+          </div>
 
-        <div>
-          <label className="block text-xs font-medium text-gray-600 dark:text-neutral-300 mb-1.5">
-            {t.account?.email || 'Email Address'}
-          </label>
-          <input
-            type="email"
-            required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder={t.account?.emailPlaceholder || (language === 'bn' ? 'আপনার ইমেইল ঠিকানা লিখুন' : 'Enter your email address')}
-            className="w-full text-sm px-3.5 py-2.5 rounded-xl bg-softgray dark:bg-neutral-800/80 border border-transparent focus:border-terracotta dark:focus:border-terracotta focus:bg-white dark:focus:bg-neutral-900 outline-none text-charcoal dark:text-white transition-all"
-          />
-          <p className="text-[10px] text-gray-400 mt-1">
-            {language === 'bn' ? 'এখানে আপনার ইমেইল যুক্ত বা পরিবর্তন করতে পারেন।' : 'You can enter or update your email address here.'}
-          </p>
+          <div>
+            <label className="block text-xs font-medium text-gray-600 dark:text-neutral-300 mb-1.5">
+              {t.account?.email || 'Email Address'}
+            </label>
+            <input
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder={t.account?.emailPlaceholder || (language === 'bn' ? 'আপনার ইমেইল ঠিকানা লিখুন' : 'Enter your email address')}
+              className="w-full text-sm px-3.5 py-2.5 rounded-xl bg-softgray dark:bg-neutral-800/80 border border-transparent focus:border-terracotta dark:focus:border-terracotta focus:bg-white dark:focus:bg-neutral-900 outline-none text-charcoal dark:text-white transition-all"
+            />
+            <p className="text-[10px] text-gray-400 mt-1">
+              {language === 'bn' ? 'এখানে আপনার ইমেইল যুক্ত বা পরিবর্তন করতে পারেন।' : 'You can enter or update your email address here.'}
+            </p>
+          </div>
         </div>
 
         <div className="pt-2">

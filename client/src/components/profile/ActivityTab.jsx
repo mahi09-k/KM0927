@@ -131,7 +131,7 @@ export default function ActivityTab({
               </Link>
             </div>
           ) : (
-            <div className="space-y-2.5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {savedRecipes.map((recipe) => (
                 <div
                   key={recipe.id}
@@ -204,7 +204,7 @@ export default function ActivityTab({
               </p>
             </div>
           ) : (
-            <div className="space-y-2.5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {createdRecipes.map((recipe) => (
                 <div
                   key={recipe.id}

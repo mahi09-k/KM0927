@@ -84,24 +84,16 @@ export default function DesktopNav() {
           <LanguageSelector />
 
           {/* User Profile / Auth */}
-          {currentUser?.name ? (
-            <Link
-              to="/profile"
-              className="flex items-center gap-2.5 pl-2 pr-3 py-1 rounded-full bg-softgray/70 dark:bg-neutral-800/80 hover:bg-softgray dark:hover:bg-neutral-800 transition-all border border-black/5 dark:border-white/5"
-            >
-              <UserAvatar user={currentUser} size="sm" />
-              <span className="text-xs font-semibold text-charcoal dark:text-neutral-200 max-w-[120px] truncate">
-                {currentUser.name}
-              </span>
-            </Link>
-          ) : (
-            <button
-              onClick={() => openAuthModal('login')}
-              className="px-4 py-2 rounded-xl bg-terracotta text-white text-xs font-semibold hover:bg-orange-700 transition shadow-sm"
-            >
-              {language === 'bn' ? 'লগইন' : 'Sign In'}
-            </button>
-          )}
+          <Link
+            to="/profile"
+            className="flex items-center gap-2.5 pl-2 pr-3.5 py-1 rounded-full bg-softgray/70 dark:bg-neutral-800/80 hover:bg-softgray dark:hover:bg-neutral-800 transition-all border border-black/5 dark:border-white/5 group"
+            title={currentUser?.name || (language === 'bn' ? 'অতিথি শেফ' : 'Guest Chef')}
+          >
+            <UserAvatar user={currentUser} size="sm" />
+            <span className="text-xs font-semibold text-charcoal dark:text-neutral-200 max-w-[120px] truncate group-hover:text-terracotta transition-colors">
+              {currentUser?.name || (language === 'bn' ? 'অতিথি শেফ' : 'Guest Chef')}
+            </span>
+          </Link>
         </div>
       </div>
     </nav>
