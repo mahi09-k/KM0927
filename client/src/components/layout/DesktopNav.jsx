@@ -25,10 +25,12 @@ export default function DesktopNav() {
     <nav className="hidden md:block sticky top-0 z-50 bg-white/90 dark:bg-[#151514]/90 backdrop-blur-md border-b border-black/5 dark:border-white/5 transition-colors shadow-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-2.5 flex-shrink-0 group">
-          <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-terracotta to-amber-500 flex items-center justify-center text-xl shadow-md group-hover:scale-105 transition-transform">
-            🍳
-          </div>
+        <Link to="/" className="flex items-center gap-3 flex-shrink-0 group">
+          <img
+            src="/logo.png"
+            alt="SizzleSpoon Logo"
+            className="w-10 h-10 object-contain rounded-xl shadow-xs group-hover:scale-105 transition-transform"
+          />
           <div>
             <span className="font-display font-extrabold text-xl text-charcoal dark:text-white tracking-tight">
               SizzleSpoon

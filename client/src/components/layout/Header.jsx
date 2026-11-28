@@ -13,18 +13,12 @@ export default function Header({ title, subtitle, showLang = true, showProfileSh
 
   return (
     <header className="px-4 sm:px-6 lg:px-8 pt-5 md:pt-8 pb-4">
-      <div className="flex items-start justify-between gap-4">
-        <div className="flex-1">
-          <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-charcoal dark:text-white leading-tight tracking-tight">
-            {title}
-          </h1>
-          {subtitle && (
-            <p className="text-xs sm:text-sm md:text-base text-gray-500 dark:text-neutral-400 mt-1.5 leading-relaxed max-w-3xl">
-              {subtitle}
-            </p>
-          )}
-        </div>
-        <div className="flex md:hidden items-center gap-2 flex-shrink-0 pt-1">
+      <div className="flex md:hidden items-center justify-between pb-3 mb-2 border-b border-black/5 dark:border-white/5">
+        <Link to="/" className="flex items-center gap-2">
+          <img src="/logo.png" alt="SizzleSpoon" className="w-8 h-8 rounded-lg object-contain shadow-xs" />
+          <span className="font-display font-extrabold text-lg text-charcoal dark:text-white tracking-tight">SizzleSpoon</span>
+        </Link>
+        <div className="flex items-center gap-2">
           <button
             onClick={toggleTheme}
             aria-label="Toggle theme"
@@ -42,6 +36,18 @@ export default function Header({ title, subtitle, showLang = true, showProfileSh
             >
               <UserAvatar user={currentUser} size="sm" />
             </Link>
+          )}
+        </div>
+      </div>
+      <div className="flex items-start justify-between gap-4">
+        <div className="flex-1">
+          <h1 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-charcoal dark:text-white leading-tight tracking-tight">
+            {title}
+          </h1>
+          {subtitle && (
+            <p className="text-xs sm:text-sm md:text-base text-gray-500 dark:text-neutral-400 mt-1.5 leading-relaxed max-w-3xl">
+              {subtitle}
+            </p>
           )}
         </div>
       </div>
