@@ -8,7 +8,7 @@ const bangladeshiRecipes = [
     cook_time: 90,
     base_servings: 6,
     description: 'Legendary Old Dhaka style dum biryani made with marinated raw mutton, fragrant Chinigura rice, fried potatoes, and saffron milk.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800',
+    thumbnail_url: '/images/recipes/dhaka-shahi-kacchi-biryani.jpg',
     ingredients: [
       { name: 'mutton pieces', base_quantity: 1000, unit: 'g', department: 'Meat/Seafood' },
       { name: 'chinigura rice', base_quantity: 500, unit: 'g', department: 'Pantry' },
@@ -38,7 +38,7 @@ const bangladeshiRecipes = [
     cook_time: 110,
     base_servings: 6,
     description: 'The crowning glory of Chittagong cuisine: beef slow-cooked in mustard oil until intensely dark, deeply caramelized, and tender.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=800',
+    thumbnail_url: '/images/recipes/beef-kala-bhuna-chittagong-style.jpg',
     ingredients: [
       { name: 'beef brisket & shank', base_quantity: 1200, unit: 'g', department: 'Meat/Seafood' },
       { name: 'mustard oil', base_quantity: 0.75, unit: 'cup', department: 'Pantry' },
@@ -65,7 +65,7 @@ const bangladeshiRecipes = [
     cook_time: 20,
     base_servings: 4,
     description: 'Padma River Hilsa steaks gently simmered in stone-ground yellow and black mustard paste with green chilies and pungent mustard oil.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800',
+    thumbnail_url: '/images/recipes/shorshe-ilish-hilsa-in-mustard-gravy.jpg',
     ingredients: [
       { name: 'ilish hilsa steaks', base_quantity: 4, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'yellow mustard seeds', base_quantity: 3, unit: 'tbsp', department: 'Pantry' },
@@ -526,14 +526,14 @@ const additionalTitles = [
 ];
 
 const additionalBdThumbnails = {
-  'Tel Koi (Climbing Perch in Mustard Gravy)': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800',
-  'Rui Posto (Carp in Poppy Seed Paste)': 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
-  'Shutki Bhuna (Spicy Dried Loitta Fish)': 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
-  'Cholar Dal with Coconut': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
-  'Luchi (Bengali Deep-Fried Puffed Bread)': 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800',
-  'Beguni (Crispy Eggplant Fritters)': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
-  'Khasir Mangshor Jhol (Home Mutton Curry)': 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
-  'Murgir Lal Jhol (Spicy Red Chicken Curry)': 'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800',
+  'Tel Koi (Climbing Perch in Mustard Gravy)': '/images/recipes/tel-koi-climbing-perch-in-mustard-gravy.jpg',
+  'Rui Posto (Carp in Poppy Seed Paste)': '/images/recipes/rui-posto-carp-in-poppy-seed-paste.jpg',
+  'Shutki Bhuna (Spicy Dried Loitta Fish)': '/images/recipes/shutki-bhuna-spicy-dried-loitta-fish.jpg',
+  'Cholar Dal with Coconut': '/images/recipes/cholar-dal-with-coconut.jpg',
+  'Luchi (Bengali Deep-Fried Puffed Bread)': '/images/recipes/luchi-bengali-deep-fried-puffed-bread.jpg',
+  'Beguni (Crispy Eggplant Fritters)': '/images/recipes/beguni-crispy-eggplant-fritters.jpg',
+  'Khasir Mangshor Jhol (Home Mutton Curry)': '/images/recipes/khasir-mangshor-jhol-home-mutton-curry.jpg',
+  'Murgir Lal Jhol (Spicy Red Chicken Curry)': '/images/recipes/murgir-lal-jhol-spicy-red-chicken-curry.jpg',
   'Mochar Ghonto (Banana Blossom Curry)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
   'Dhokar Dalna (Lentil Cake Curry)': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
   'Chanar Dalna (Cottage Cheese Curry)': 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800',

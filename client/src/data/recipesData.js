@@ -9,7 +9,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 90,
     "base_servings": 6,
     "description": "Legendary Old Dhaka style dum biryani made with marinated raw mutton, fragrant Chinigura rice, fried potatoes, and saffron milk.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800",
+    "thumbnail_url": "/images/recipes/dhaka-shahi-kacchi-biryani.jpg",
     "ingredients": [
       {
         "id": 1,
@@ -146,7 +146,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 110,
     "base_servings": 6,
     "description": "The crowning glory of Chittagong cuisine: beef slow-cooked in mustard oil until intensely dark, deeply caramelized, and tender.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=800",
+    "thumbnail_url": "/images/recipes/beef-kala-bhuna-chittagong-style.jpg",
     "ingredients": [
       {
         "id": 11,
@@ -260,7 +260,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Padma River Hilsa steaks gently simmered in stone-ground yellow and black mustard paste with green chilies and pungent mustard oil.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800",
+    "thumbnail_url": "/images/recipes/shorshe-ilish-hilsa-in-mustard-gravy.jpg",
     "ingredients": [
       {
         "id": 19,
@@ -1895,7 +1895,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Spicy mustard oil braised climbing perch with green chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800",
+    "thumbnail_url": "/images/recipes/tel-koi-climbing-perch-in-mustard-gravy.jpg",
     "ingredients": [
       {
         "id": 124,
@@ -1978,7 +1978,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Rohu steaks cooked in silky poppy seed paste with green chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800",
+    "thumbnail_url": "/images/recipes/rui-posto-carp-in-poppy-seed-paste.jpg",
     "ingredients": [
       {
         "id": 129,
@@ -2061,7 +2061,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 4,
     "description": "Dried fish braised with heavy garlic, onions, and red chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
+    "thumbnail_url": "/images/recipes/shutki-bhuna-spicy-dried-loitta-fish.jpg",
     "ingredients": [
       {
         "id": 134,
@@ -2144,7 +2144,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 4,
     "description": "Split Bengal gram cooked with fried coconut slices and whole spices.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800",
+    "thumbnail_url": "/images/recipes/cholar-dal-with-coconut.jpg",
     "ingredients": [
       {
         "id": 139,
@@ -2227,7 +2227,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Golden puffed maida flatbreads fried in pure ghee.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800",
+    "thumbnail_url": "/images/recipes/luchi-bengali-deep-fried-puffed-bread.jpg",
     "ingredients": [
       {
         "id": 144,
@@ -2310,7 +2310,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Eggplant slices dipped in spiced chickpea batter and fried crisp.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1562802378-063ec186a863?w=800",
+    "thumbnail_url": "/images/recipes/beguni-crispy-eggplant-fritters.jpg",
     "ingredients": [
       {
         "id": 149,
@@ -2393,7 +2393,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 60,
     "base_servings": 5,
     "description": "Traditional Sunday mutton curry with big golden potato chunks.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
+    "thumbnail_url": "/images/recipes/khasir-mangshor-jhol-home-mutton-curry.jpg",
     "ingredients": [
       {
         "id": 154,
@@ -2476,7 +2476,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 40,
     "base_servings": 4,
     "description": "Classic rustic chicken curry with deeply browned onions.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800",
+    "thumbnail_url": "/images/recipes/murgir-lal-jhol-spicy-red-chicken-curry.jpg",
     "ingredients": [
       {
         "id": 159,
