@@ -8,7 +8,7 @@ const bangladeshiRecipes = [
     cook_time: 90,
     base_servings: 6,
     description: 'Legendary Old Dhaka style dum biryani made with marinated raw mutton, fragrant Chinigura rice, fried potatoes, and saffron milk.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800',
     ingredients: [
       { name: 'mutton pieces', base_quantity: 1000, unit: 'g', department: 'Meat/Seafood' },
       { name: 'chinigura rice', base_quantity: 500, unit: 'g', department: 'Pantry' },
@@ -38,7 +38,7 @@ const bangladeshiRecipes = [
     cook_time: 110,
     base_servings: 6,
     description: 'The crowning glory of Chittagong cuisine: beef slow-cooked in mustard oil until intensely dark, deeply caramelized, and tender.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=800',
     ingredients: [
       { name: 'beef brisket & shank', base_quantity: 1200, unit: 'g', department: 'Meat/Seafood' },
       { name: 'mustard oil', base_quantity: 0.75, unit: 'cup', department: 'Pantry' },
@@ -65,7 +65,7 @@ const bangladeshiRecipes = [
     cook_time: 20,
     base_servings: 4,
     description: 'Padma River Hilsa steaks gently simmered in stone-ground yellow and black mustard paste with green chilies and pungent mustard oil.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800',
     ingredients: [
       { name: 'ilish hilsa steaks', base_quantity: 4, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'yellow mustard seeds', base_quantity: 3, unit: 'tbsp', department: 'Pantry' },
@@ -92,7 +92,7 @@ const bangladeshiRecipes = [
     cook_time: 25,
     base_servings: 4,
     description: 'Royal freshwater Golda Chingri (giant prawns) cooked in rich, silky coconut milk flavored with cardamom, cinnamon, and mild green chilies.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1559742811-822873691df8?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800',
     ingredients: [
       { name: 'golda chingri jumbo prawns', base_quantity: 8, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'thick coconut milk', base_quantity: 1.5, unit: 'cup', department: 'Pantry' },
@@ -120,7 +120,7 @@ const bangladeshiRecipes = [
     cook_time: 45,
     base_servings: 5,
     description: 'A celebration centerpiece: bone-in chicken thighs braised in yogurt and spices, layered with fragrant Kalijira rice, alu bukhara, and mawa.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800',
     ingredients: [
       { name: 'chicken whole leg cut in half', base_quantity: 800, unit: 'g', department: 'Meat/Seafood' },
       { name: 'kalijira rice', base_quantity: 500, unit: 'g', department: 'Pantry' },
@@ -147,7 +147,7 @@ const bangladeshiRecipes = [
     cook_time: 80,
     base_servings: 6,
     description: 'Chittagong traditional feast beef braised with mustard oil, fenugreek, dried whole red chilies, and white poppy seeds.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
     ingredients: [
       { name: 'beef cubes with bone', base_quantity: 1000, unit: 'g', department: 'Meat/Seafood' },
       { name: 'mustard oil', base_quantity: 0.5, unit: 'cup', department: 'Pantry' },
@@ -171,7 +171,7 @@ const bangladeshiRecipes = [
     cook_time: 50,
     base_servings: 5,
     description: 'Small tender cubes of beef cooked in pure mustard oil, green chilies, and whole spices, then tossed with Chinigura rice.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800',
     ingredients: [
       { name: 'beef boneless small cubes', base_quantity: 600, unit: 'g', department: 'Meat/Seafood' },
       { name: 'chinigura rice', base_quantity: 450, unit: 'g', department: 'Pantry' },
@@ -194,7 +194,7 @@ const bangladeshiRecipes = [
     cook_time: 25,
     base_servings: 4,
     description: 'Everyday Bengali comfort meal: shallow-fried Rohu carp steaks simmered in light cumin-ginger broth with potatoes and winter cauliflower.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800',
     ingredients: [
       { name: 'rui carp steaks', base_quantity: 4, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'cauliflower florets', base_quantity: 1.5, unit: 'cup', department: 'Produce' },
@@ -218,7 +218,7 @@ const bangladeshiRecipes = [
     cook_time: 35,
     base_servings: 4,
     description: 'Rainy-day Bengali staple made with roasted moong dal, Chinigura rice, ghee, and whole warming spices.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800',
     ingredients: [
       { name: 'chinigura rice', base_quantity: 300, unit: 'g', department: 'Pantry' },
       { name: 'roasted yellow moong dal', base_quantity: 200, unit: 'g', department: 'Pantry' },
@@ -313,7 +313,7 @@ const bangladeshiRecipes = [
     cook_time: 20,
     base_servings: 4,
     description: 'Hilsa fish steaks coated with stone-ground mustard, coconut paste, and green chilies, wrapped in fresh banana leaves and pan-steamed.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800',
     ingredients: [
       { name: 'ilish steaks', base_quantity: 4, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'banana leaves', base_quantity: 4, unit: 'piece', department: 'Produce' },
@@ -336,7 +336,7 @@ const bangladeshiRecipes = [
     cook_time: 75,
     base_servings: 5,
     description: 'A delicate royal Mughlai dish: tender mutton simmered in fragrant yogurt, cashew paste, mawa, white pepper, and mita attar.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800',
     ingredients: [
       { name: 'mutton pieces with marrow', base_quantity: 900, unit: 'g', department: 'Meat/Seafood' },
       { name: 'sour yogurt whisked', base_quantity: 1, unit: 'cup', department: 'Dairy' },
@@ -361,7 +361,7 @@ const bangladeshiRecipes = [
     cook_time: 35,
     base_servings: 4,
     description: 'Feather-light dumplings scraped from fresh clown knifefish, poached in spiced broth, then simmered in rich tomato gravy.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800',
     ingredients: [
       { name: 'chitol fish scraped flesh', base_quantity: 500, unit: 'g', department: 'Meat/Seafood' },
       { name: 'boiled potato mashed', base_quantity: 0.5, unit: 'cup', department: 'Produce' },
@@ -385,7 +385,7 @@ const bangladeshiRecipes = [
     cook_time: 15,
     base_servings: 4,
     description: 'Delicate freshwater butterfish gently poached in mustard oil infused with nigella seeds and fresh slit green chilies.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?w=800',
     ingredients: [
       { name: 'pabda fish whole cleaned', base_quantity: 4, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'kalonji nigella seeds', base_quantity: 1, unit: 'tsp', department: 'Pantry' },
@@ -407,7 +407,7 @@ const bangladeshiRecipes = [
     cook_time: 25,
     base_servings: 4,
     description: 'Sweet, tender matchstick bottle gourd cooked with sweet baby river prawns, turmeric, and fresh cilantro.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1559742811-822873691df8?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=800',
     ingredients: [
       { name: 'bottle gourd julienned', base_quantity: 600, unit: 'g', department: 'Produce' },
       { name: 'small river shrimp', base_quantity: 200, unit: 'g', department: 'Meat/Seafood' },
@@ -430,7 +430,7 @@ const bangladeshiRecipes = [
     cook_time: 15,
     base_servings: 4,
     description: 'The definitive Iftar snack: coarsely ground masoor dal fritters packed with crunchy sliced onions and green chilies.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800',
     ingredients: [
       { name: 'red lentils masoor dal soaked', base_quantity: 1, unit: 'cup', department: 'Pantry' },
       { name: 'sliced onions', base_quantity: 1.5, unit: 'cup', department: 'Produce' },
@@ -525,6 +525,39 @@ const additionalTitles = [
   ['Kakral Chingri Bhorta', 'seafood', 15, 20, 4, 'Teasel gourd stuffed with spiced prawns and mashed with mustard oil.']
 ];
 
+const additionalBdThumbnails = {
+  'Tel Koi (Climbing Perch in Mustard Gravy)': 'https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800',
+  'Rui Posto (Carp in Poppy Seed Paste)': 'https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800',
+  'Shutki Bhuna (Spicy Dried Loitta Fish)': 'https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?w=800',
+  'Cholar Dal with Coconut': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+  'Luchi (Bengali Deep-Fried Puffed Bread)': 'https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800',
+  'Beguni (Crispy Eggplant Fritters)': 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800',
+  'Khasir Mangshor Jhol (Home Mutton Curry)': 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800',
+  'Murgir Lal Jhol (Spicy Red Chicken Curry)': 'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800',
+  'Mochar Ghonto (Banana Blossom Curry)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
+  'Dhokar Dalna (Lentil Cake Curry)': 'https://images.unsplash.com/photo-1627308595216-ec761d3bfe2a?w=800',
+  'Chanar Dalna (Cottage Cheese Curry)': 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800',
+  'Potol Posto (Pointed Gourd with Poppy Seeds)': 'https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=800',
+  'Borboti Bhorta (Yardlong Bean Mash)': 'https://images.unsplash.com/photo-1627308595229-62e77b2f5e82?w=800',
+  'Tomato Bhorta (Charred Tomato Mash)': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+  'Dal Puri (Spiced Lentil Stuffed Bread)': 'https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800',
+  'Chachchari (Mixed Vegetable Mustard Stir-Fry)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
+  'Shobji Labra (Traditional Mixed Vegetables)': 'https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800',
+  'Fulkopi Diye Rui Mach (Carp with Winter Cauliflower)': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800',
+  'Doodh Maach (Fish in Milk Gravy)': 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800',
+  'Macher Matha Diye Mung Dal (Fish Head Lentils)': 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+  'Chingri Macher Chop (Bengali Prawn Croquettes)': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
+  'Shahi Tukra (Old Dhaka Saffron Toast)': 'https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800',
+  'Roshogolla in Cardamom Syrup': 'https://images.unsplash.com/photo-1594398901394-4e34939a4fd0?w=800',
+  'Chomchom (Tangail Style Sweet)': 'https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800',
+  'Shemai Zorda (Sweet Dry Vermicelli)': 'https://images.unsplash.com/photo-1624561172888-ac93c696e10c?w=800',
+  'Firni (Creamy Rice Pudding in Clay Cup)': 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800',
+  'Morog Chaap (Mughlai Braised Chicken)': 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800',
+  'Beef Shikampuri Kebab': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+  'Panta Ilish with Dry Chili': 'https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800',
+  'Kakral Chingri Bhorta': 'https://images.unsplash.com/photo-1565559673600-d9bcffb78b46?w=800',
+};
+
 for (let i = 0; i < additionalTitles.length; i++) {
   const [title, category, prep, cook, serv, desc] = additionalTitles[i];
   bangladeshiRecipes.push({
@@ -535,7 +568,7 @@ for (let i = 0; i < additionalTitles.length; i++) {
     cook_time: cook,
     base_servings: serv,
     description: desc,
-    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+    thumbnail_url: additionalBdThumbnails[title] || 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
     ingredients: [
       { name: 'main base ingredient', base_quantity: 500, unit: 'g', department: category === 'seafood' || category === 'meat' ? 'Meat/Seafood' : 'Produce' },
       { name: 'mustard oil', base_quantity: 2, unit: 'tbsp', department: 'Pantry' },

@@ -133,7 +133,7 @@ const indianRecipes = [
     cook_time: 35,
     base_servings: 4,
     description: 'Robust Punjabi chickpea curry steeped with dried pomegranate seeds (anardana), tea leaves for dark color, and warm spices.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1517244683847-7456b63c5969?w=800',
     ingredients: [
       { name: 'white chickpeas kabuli chana', base_quantity: 350, unit: 'g', department: 'Pantry' },
       { name: 'anardana pomegranate seed powder', base_quantity: 1, unit: 'tbsp', department: 'Pantry' },
@@ -157,7 +157,7 @@ const indianRecipes = [
     cook_time: 60,
     base_servings: 5,
     description: 'Tender bone-in lamb cooked in a fragrant gravy flavored with Kashmiri chilies, fennel seed powder (saunf), and dry ginger (soonth).',
-    thumbnail_url: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800',
     ingredients: [
       { name: 'mutton lamb shoulder pieces', base_quantity: 800, unit: 'g', department: 'Meat/Seafood' },
       { name: 'mustard oil', base_quantity: 4, unit: 'tbsp', department: 'Pantry' },
@@ -205,7 +205,7 @@ const indianRecipes = [
     cook_time: 35,
     base_servings: 4,
     description: 'Fiery South Indian classic from Tamil Nadu: chicken simmered in freshly roasted stone-ground coconut, black pepper, and star anise.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800',
     ingredients: [
       { name: 'bone-in chicken', base_quantity: 750, unit: 'g', department: 'Meat/Seafood' },
       { name: 'black peppercorns', base_quantity: 1.5, unit: 'tbsp', department: 'Pantry' },
@@ -291,6 +291,49 @@ const additionalIndian = [
   ['Chicken Tikka Skewers', 'snack', 20, 20, 4, 'Juicy boneless chicken chunks marinated in tandoori spices.']
 ];
 
+const additionalIndianThumbnails = {
+  'Malai Kofta in Creamy Cashew Gravy': 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800',
+  'Punjabi Rajma Masala': 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
+  'Dal Tadka with Ghee Cumin Tempering': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+  'Aloo Gobi Matar': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
+  'Lamb Vindaloo (Goan Fiery Stew)': 'https://images.unsplash.com/photo-1574484284002-952d92456975?w=800',
+  'Masala Dosa with Sambar & Chutney': 'https://images.unsplash.com/photo-1630383249896-424e482df921?w=800',
+  'Steamed Idli with Coconut Chutney': 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800',
+  'Crispy Medu Vada': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
+  'Smoky Punjabi Baingan Bharta': 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800',
+  'Chicken 65 (Crispy Spiced Bites)': 'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800',
+  'Kadai Paneer with Bell Peppers': 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800',
+  'Tandoori Paneer Tikka': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+  'Bhindi Masala (Spiced Okra)': 'https://images.unsplash.com/photo-1627308595216-ec761d3bfe2a?w=800',
+  'Fragrant Vegetable Pulao': 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800',
+  'Jeera Rice with Ghee': 'https://images.unsplash.com/photo-1536304993881-ff86e0c9c0f0?w=800',
+  'Garlic Butter Naan': 'https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800',
+  'Chole Bhature (Fluffy Puffed Bread)': 'https://images.unsplash.com/photo-1517244683847-7456b63c5969?w=800',
+  'Mumbai Pav Bhaji': 'https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=800',
+  'Vada Pav with Garlic Chutney': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
+  'Pani Puri with Spicy Mint Water': 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800',
+  'Bhel Puri Street Style': 'https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800',
+  'Lucknowi Chicken Dum Biryani': 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800',
+  'Keema Matar (Spiced Minced Lamb)': 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
+  'Methi Malai Matar': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
+  'Fish Amritsari': 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800',
+  'Tandoori Roast Chicken': 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800',
+  'Kerala Malabar Prawn Curry': 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800',
+  'Appam with Vegetable Coconut Stew': 'https://images.unsplash.com/photo-1630383249896-424e482df921?w=800',
+  'South Indian Lemon Rice': 'https://images.unsplash.com/photo-1536304993881-ff86e0c9c0f0?w=800',
+  'Karnataka Bisi Bele Bath': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+  'Kashmiri Dum Aloo': 'https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=800',
+  'Shahi Paneer in White Gravy': 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800',
+  'Warm Gulab Jamun in Rose Syrup': 'https://images.unsplash.com/photo-1594398901394-4e34939a4fd0?w=800',
+  'Gajar Ka Halwa with Ghee & Nuts': 'https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800',
+  'Rasmalai in Saffron Milk': 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800',
+  'Kaju Katli (Cashew Fudge)': 'https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800',
+  'Mango Lassi Smoothie': 'https://images.unsplash.com/photo-1543362906-acfc16c67564?w=800',
+  'Classic Cardamom Kheer': 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800',
+  'Egg Roast Malabar Style': 'https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800',
+  'Chicken Tikka Skewers': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+};
+
 for (let i = 0; i < additionalIndian.length; i++) {
   const [title, category, prep, cook, serv, desc] = additionalIndian[i];
   indianRecipes.push({
@@ -301,7 +344,7 @@ for (let i = 0; i < additionalIndian.length; i++) {
     cook_time: cook,
     base_servings: serv,
     description: desc,
-    thumbnail_url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800',
+    thumbnail_url: additionalIndianThumbnails[title] || 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
     ingredients: [
       { name: 'main ingredient', base_quantity: 450, unit: 'g', department: category === 'meat' || category === 'seafood' ? 'Meat/Seafood' : 'Produce' },
       { name: 'ghee or oil', base_quantity: 2, unit: 'tbsp', department: 'Dairy' },

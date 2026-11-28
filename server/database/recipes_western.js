@@ -83,7 +83,7 @@ const westernRecipes = [
     cook_time: 150,
     base_servings: 6,
     description: 'Julia Child inspired burgundy beef stew braised in dry red wine, beef stock, carrots, pearl onions, and sautéed cremini mushrooms.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
     ingredients: [
       { name: 'chuck roast beef cubes', base_quantity: 1200, unit: 'g', department: 'Meat/Seafood' },
       { name: 'bacon lardons', base_quantity: 150, unit: 'g', department: 'Meat/Seafood' },
@@ -109,7 +109,7 @@ const westernRecipes = [
     cook_time: 12,
     base_servings: 2,
     description: 'Thick-cut prime ribeye steak seared in a smoking-hot cast iron skillet and basted with foaming rosemary-thyme garlic butter.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1558030006-450675393462?w=800',
     ingredients: [
       { name: 'prime ribeye steak 1.5 inch', base_quantity: 2, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'unsalted butter', base_quantity: 3, unit: 'tbsp', department: 'Dairy' },
@@ -157,7 +157,7 @@ const westernRecipes = [
     cook_time: 30,
     base_servings: 4,
     description: 'Hearty East Coast classic with fresh tender clams, crisp bacon lardons, diced Yukon gold potatoes, and rich cream broth.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800',
     ingredients: [
       { name: 'canned or fresh clams in juice', base_quantity: 2, unit: 'can', department: 'Meat/Seafood' },
       { name: 'thick cut bacon diced', base_quantity: 4, unit: 'slice', department: 'Meat/Seafood' },
@@ -205,7 +205,7 @@ const westernRecipes = [
     cook_time: 25,
     base_servings: 4,
     description: 'Crispy golden breaded chicken cutlets smothered in slow-cooked san marzano marinara, fresh mozzarella, and grated parmesan.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800',
     ingredients: [
       { name: 'chicken breasts pounded thin', base_quantity: 2, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'panko breadcrumbs', base_quantity: 1.5, unit: 'cup', department: 'Pantry' },
@@ -229,7 +229,7 @@ const westernRecipes = [
     cook_time: 30,
     base_servings: 4,
     description: 'Carnaroli arborio rice slowly coaxed with warm vegetable stock, butter-sautéed wild porcini mushrooms, white wine, and Parmigiano.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800',
     ingredients: [
       { name: 'arborio or carnaroli rice', base_quantity: 350, unit: 'g', department: 'Pantry' },
       { name: 'mixed wild mushrooms sliced', base_quantity: 300, unit: 'g', department: 'Produce' },
@@ -291,6 +291,31 @@ const additionalWestern = [
   ['Avocado Toast with Poached Egg', 'breakfast', 10, 5, 2, 'Toasted sourdough mashed with avocado, chili flakes, and soft egg.']
 ];
 
+const additionalWesternThumbnails = {
+  'Eggs Benedict with Velvety Hollandaise': 'https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=800',
+  'Greek Village Salad with Kalamata & Feta': 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800',
+  'Caprese Salad with Aged Balsamic Glaze': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+  'Velvety Roasted Butternut Squash Soup': 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=800',
+  'Italian Minestrone with Cannellini Beans': 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800',
+  'Grilled Salmon with Steamed Asparagus': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800',
+  'Swedish Meatballs with Lingonberry Jam': 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
+  'Crispy Calamari Fritti with Marinara': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
+  'Shakshuka with Crumbled Feta': 'https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800',
+  'Roasted Lemon Rosemary Whole Chicken': 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800',
+  'Classic Chicken Cordon Bleu': 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800',
+  'Smoky Pulled Pork Sliders': 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800',
+  'Warm Spinach and Artichoke Dip': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
+  'Linguine alle Vongole (Clam Pasta)': 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800',
+  'French Cr\u00eapes with Chantilly Cream': 'https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800',
+  'Belgian Buttermilk Waffles': 'https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800',
+  'New York Baked Cheesecake': 'https://images.unsplash.com/photo-1567171466295-4afa63d45416?w=800',
+  'Classic Espresso Tiramisu': 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800',
+  'Molten Chocolate Lava Cake': 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800',
+  'Caramelized Apple Tarte Tatin': 'https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800',
+  'Vanilla Bean Cr\u00e8me Br\u00fbl\u00e9e': 'https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=800',
+  'Avocado Toast with Poached Egg': 'https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=800',
+};
+
 for (let i = 0; i < additionalWestern.length; i++) {
   const [title, category, prep, cook, serv, desc] = additionalWestern[i];
   westernRecipes.push({
@@ -301,7 +326,7 @@ for (let i = 0; i < additionalWestern.length; i++) {
     cook_time: cook,
     base_servings: serv,
     description: desc,
-    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
+    thumbnail_url: additionalWesternThumbnails[title] || 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
     ingredients: [
       { name: 'primary ingredient', base_quantity: 400, unit: 'g', department: category === 'meat' || category === 'seafood' ? 'Meat/Seafood' : 'Pantry' },
       { name: 'olive oil or butter', base_quantity: 2, unit: 'tbsp', department: 'Pantry' },
