@@ -783,7 +783,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Everyday Bengali comfort meal: shallow-fried Rohu carp steaks simmered in light cumin-ginger broth with potatoes and winter cauliflower.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800",
     "ingredients": [
       {
         "id": 54,
@@ -874,7 +874,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 35,
     "base_servings": 4,
     "description": "Rainy-day Bengali staple made with roasted moong dal, Chinigura rice, ghee, and whole warming spices.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800",
     "ingredients": [
       {
         "id": 60,
@@ -1139,7 +1139,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Hard-boiled eggs prick-scored and fried in turmeric oil, then braised in thick, deeply spiced onion and tomato gravy.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800",
     "ingredients": [
       {
         "id": 77,
@@ -1895,7 +1895,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Spicy mustard oil braised climbing perch with green chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800",
     "ingredients": [
       {
         "id": 124,
@@ -1978,7 +1978,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Rohu steaks cooked in silky poppy seed paste with green chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800",
     "ingredients": [
       {
         "id": 129,
@@ -2061,7 +2061,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 4,
     "description": "Dried fish braised with heavy garlic, onions, and red chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
     "ingredients": [
       {
         "id": 134,
@@ -2227,7 +2227,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Golden puffed maida flatbreads fried in pure ghee.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800",
     "ingredients": [
       {
         "id": 144,
@@ -2310,7 +2310,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Eggplant slices dipped in spiced chickpea batter and fried crisp.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1562802378-063ec186a863?w=800",
     "ingredients": [
       {
         "id": 149,
@@ -2393,7 +2393,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 60,
     "base_servings": 5,
     "description": "Traditional Sunday mutton curry with big golden potato chunks.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
     "ingredients": [
       {
         "id": 154,
@@ -2642,7 +2642,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 4,
     "description": "Steamed and fried chana dal cakes simmered in ginger-cumin sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1627308595216-ec761d3bfe2a?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800",
     "ingredients": [
       {
         "id": 169,
@@ -2891,7 +2891,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Boiled yardlong beans mashed with garlic, dried chilies, and mustard oil.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1627308595229-62e77b2f5e82?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
     "ingredients": [
       {
         "id": 184,
@@ -3057,7 +3057,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Crispy puffed breads filled with seasoned yellow lentils.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800",
     "ingredients": [
       {
         "id": 194,
@@ -3140,7 +3140,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Seasonal vegetable medley stir-fried with mustard seed paste.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800",
     "ingredients": [
       {
         "id": 199,
@@ -3223,7 +3223,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 5,
     "description": "Festive vegetable medley slow-simmered with paanch phoron and ghee.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
     "ingredients": [
       {
         "id": 204,
@@ -4136,7 +4136,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Spiced minced beef patties stuffed with yogurt and mint.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
     "ingredients": [
       {
         "id": 259,
@@ -4302,7 +4302,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Teasel gourd stuffed with spiced prawns and mashed with mustard oil.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1565559673600-d9bcffb78b46?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800",
     "ingredients": [
       {
         "id": 269,
@@ -5417,7 +5417,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 40,
     "base_servings": 4,
     "description": "Slow cooked kidney beans in thick onion tomato gravy.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800",
     "ingredients": [
       {
         "id": 343,
@@ -5666,7 +5666,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 50,
     "base_servings": 4,
     "description": "Tender lamb braised in vinegar, garlic, and red chilies.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800",
     "ingredients": [
       {
         "id": 358,
@@ -6247,7 +6247,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Charred paneer cubes marinated in spiced hung curd.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?w=800",
     "ingredients": [
       {
         "id": 393,
@@ -6330,7 +6330,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Crisp stir-fried ladyfinger tossed with onions and amchur.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1627308595216-ec761d3bfe2a?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
     "ingredients": [
       {
         "id": 398,
@@ -6413,7 +6413,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Basmati rice cooked with whole spices and mixed vegetables.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800",
     "ingredients": [
       {
         "id": 403,
@@ -6496,7 +6496,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Aromatic basmati rice tempered with cumin seeds and ghee.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1536304993881-ff86e0c9c0f0?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=800",
     "ingredients": [
       {
         "id": 408,
@@ -6579,7 +6579,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Pillowy tandoor-style flatbread brushed with garlic butter.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800",
     "ingredients": [
       {
         "id": 413,
@@ -6994,7 +6994,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 5,
     "base_servings": 4,
     "description": "Puffed rice tossed with chutneys, onions, and sev.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800",
     "ingredients": [
       {
         "id": 438,
@@ -7160,7 +7160,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 4,
     "description": "Minced lamb and green peas simmered with warming spices.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=800",
     "ingredients": [
       {
         "id": 448,
@@ -7409,7 +7409,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 35,
     "base_servings": 4,
     "description": "Whole chicken marinated in spiced yogurt and roasted till charred.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800",
     "ingredients": [
       {
         "id": 463,
@@ -7658,7 +7658,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 4,
     "description": "Rice tempered with mustard seeds, peanuts, turmeric, and lemon.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1536304993881-ff86e0c9c0f0?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800",
     "ingredients": [
       {
         "id": 478,
@@ -8488,7 +8488,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Hard-boiled eggs tossed in thick caramelized onion tomato masala.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800",
     "ingredients": [
       {
         "id": 528,
@@ -8571,7 +8571,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Juicy boneless chicken chunks marinated in tandoori spices.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?w=800",
     "ingredients": [
       {
         "id": 533,
@@ -8950,7 +8950,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 150,
     "base_servings": 6,
     "description": "Julia Child inspired burgundy beef stew braised in dry red wine, beef stock, carrots, pearl onions, and sautéed cremini mushrooms.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=800",
     "ingredients": [
       {
         "id": 558,
@@ -9237,7 +9237,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 30,
     "base_servings": 4,
     "description": "Hearty East Coast classic with fresh tender clams, crisp bacon lardons, diced Yukon gold potatoes, and rich cream broth.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800",
     "ingredients": [
       {
         "id": 576,
@@ -9849,7 +9849,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 40,
     "base_servings": 4,
     "description": "Thinly sliced zucchini, eggplant, and tomatoes baked over pepper sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=800",
     "ingredients": [
       {
         "id": 614,
@@ -9932,7 +9932,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 45,
     "base_servings": 5,
     "description": "Savory lamb and peas covered with golden piped mashed potatoes.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800",
     "ingredients": [
       {
         "id": 619,
@@ -10015,7 +10015,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 45,
     "base_servings": 5,
     "description": "Ground beef stew baked under a cheddar mashed potato crust.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800",
     "ingredients": [
       {
         "id": 624,
@@ -10430,7 +10430,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 40,
     "base_servings": 6,
     "description": "Tenderloin wrapped in mushroom duxelles, prosciutto, and puff pastry.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1558030006-450675393462?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
     "ingredients": [
       {
         "id": 649,
@@ -10513,7 +10513,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 15,
     "base_servings": 2,
     "description": "Crispy skin sea bass finished with white wine lemon caper sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800",
     "ingredients": [
       {
         "id": 654,
@@ -10596,7 +10596,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 35,
     "base_servings": 5,
     "description": "Bomba rice cooked with shrimp, mussels, calamari, and saffron.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=800",
     "ingredients": [
       {
         "id": 659,
@@ -10762,7 +10762,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 12,
     "base_servings": 4,
     "description": "Jumbo shrimp sautéed in butter, white wine, garlic, and fresh parsley.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1559742811-822873691df8?w=800",
     "ingredients": [
       {
         "id": 669,
@@ -10845,7 +10845,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 120,
     "base_servings": 4,
     "description": "Fall-off-the-bone tender ribs brushed with sweet and smoky BBQ sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800",
     "ingredients": [
       {
         "id": 674,
@@ -11011,7 +11011,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Seared beef sirloin strips in creamy mushroom sour cream sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=800",
     "ingredients": [
       {
         "id": 684,
@@ -11592,7 +11592,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 20,
     "base_servings": 4,
     "description": "Tender spiced pork-beef meatballs in velvety brown gravy.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800",
     "ingredients": [
       {
         "id": 719,
@@ -11675,7 +11675,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 10,
     "base_servings": 4,
     "description": "Flash-fried tender squid rings served with lemon wedges and sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1562802378-063ec186a863?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?w=800",
     "ingredients": [
       {
         "id": 724,
@@ -11758,7 +11758,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Poached eggs in spiced smoky bell pepper and tomato reduction.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1590412200988-a436970781fa?w=800",
     "ingredients": [
       {
         "id": 729,
@@ -11841,7 +11841,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 75,
     "base_servings": 4,
     "description": "Crispy skin herb roasted chicken stuffed with garlic and lemon.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800",
     "ingredients": [
       {
         "id": 734,
@@ -11924,7 +11924,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 25,
     "base_servings": 4,
     "description": "Breaded cutlets rolled with Swiss cheese and smoked ham.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800",
     "ingredients": [
       {
         "id": 739,
@@ -12007,7 +12007,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 180,
     "base_servings": 6,
     "description": "Slow cooked pork shoulder shredded and tossed in tangy sauce.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1623653387945-2fd25214f8fc?w=800",
     "ingredients": [
       {
         "id": 744,
@@ -12837,7 +12837,7 @@ export const FALLBACK_RECIPES = [
     "cook_time": 5,
     "base_servings": 2,
     "description": "Toasted sourdough mashed with avocado, chili flakes, and soft egg.",
-    "thumbnail_url": "https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=800",
+    "thumbnail_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800",
     "ingredients": [
       {
         "id": 794,

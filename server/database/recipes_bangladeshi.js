@@ -194,7 +194,7 @@ const bangladeshiRecipes = [
     cook_time: 25,
     base_servings: 4,
     description: 'Everyday Bengali comfort meal: shallow-fried Rohu carp steaks simmered in light cumin-ginger broth with potatoes and winter cauliflower.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
     ingredients: [
       { name: 'rui carp steaks', base_quantity: 4, unit: 'piece', department: 'Meat/Seafood' },
       { name: 'cauliflower florets', base_quantity: 1.5, unit: 'cup', department: 'Produce' },
@@ -218,7 +218,7 @@ const bangladeshiRecipes = [
     cook_time: 35,
     base_servings: 4,
     description: 'Rainy-day Bengali staple made with roasted moong dal, Chinigura rice, ghee, and whole warming spices.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
     ingredients: [
       { name: 'chinigura rice', base_quantity: 300, unit: 'g', department: 'Pantry' },
       { name: 'roasted yellow moong dal', base_quantity: 200, unit: 'g', department: 'Pantry' },
@@ -289,7 +289,7 @@ const bangladeshiRecipes = [
     cook_time: 20,
     base_servings: 4,
     description: 'Hard-boiled eggs prick-scored and fried in turmeric oil, then braised in thick, deeply spiced onion and tomato gravy.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800',
     ingredients: [
       { name: 'hard boiled eggs', base_quantity: 6, unit: 'piece', department: 'Dairy' },
       { name: 'sliced onions', base_quantity: 1.5, unit: 'cup', department: 'Produce' },
@@ -526,23 +526,23 @@ const additionalTitles = [
 ];
 
 const additionalBdThumbnails = {
-  'Tel Koi (Climbing Perch in Mustard Gravy)': 'https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=800',
-  'Rui Posto (Carp in Poppy Seed Paste)': 'https://images.unsplash.com/photo-1626201888376-a4be9e1a3a39?w=800',
-  'Shutki Bhuna (Spicy Dried Loitta Fish)': 'https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?w=800',
+  'Tel Koi (Climbing Perch in Mustard Gravy)': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800',
+  'Rui Posto (Carp in Poppy Seed Paste)': 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+  'Shutki Bhuna (Spicy Dried Loitta Fish)': 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
   'Cholar Dal with Coconut': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
-  'Luchi (Bengali Deep-Fried Puffed Bread)': 'https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800',
-  'Beguni (Crispy Eggplant Fritters)': 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800',
-  'Khasir Mangshor Jhol (Home Mutton Curry)': 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800',
+  'Luchi (Bengali Deep-Fried Puffed Bread)': 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800',
+  'Beguni (Crispy Eggplant Fritters)': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
+  'Khasir Mangshor Jhol (Home Mutton Curry)': 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800',
   'Murgir Lal Jhol (Spicy Red Chicken Curry)': 'https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800',
   'Mochar Ghonto (Banana Blossom Curry)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
-  'Dhokar Dalna (Lentil Cake Curry)': 'https://images.unsplash.com/photo-1627308595216-ec761d3bfe2a?w=800',
+  'Dhokar Dalna (Lentil Cake Curry)': 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800',
   'Chanar Dalna (Cottage Cheese Curry)': 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800',
   'Potol Posto (Pointed Gourd with Poppy Seeds)': 'https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=800',
-  'Borboti Bhorta (Yardlong Bean Mash)': 'https://images.unsplash.com/photo-1627308595229-62e77b2f5e82?w=800',
+  'Borboti Bhorta (Yardlong Bean Mash)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
   'Tomato Bhorta (Charred Tomato Mash)': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
-  'Dal Puri (Spiced Lentil Stuffed Bread)': 'https://images.unsplash.com/photo-1620189507195-68309c04c4d4?w=800',
-  'Chachchari (Mixed Vegetable Mustard Stir-Fry)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
-  'Shobji Labra (Traditional Mixed Vegetables)': 'https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800',
+  'Dal Puri (Spiced Lentil Stuffed Bread)': 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800',
+  'Chachchari (Mixed Vegetable Mustard Stir-Fry)': 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800',
+  'Shobji Labra (Traditional Mixed Vegetables)': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
   'Fulkopi Diye Rui Mach (Carp with Winter Cauliflower)': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800',
   'Doodh Maach (Fish in Milk Gravy)': 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800',
   'Macher Matha Diye Mung Dal (Fish Head Lentils)': 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
@@ -553,9 +553,9 @@ const additionalBdThumbnails = {
   'Shemai Zorda (Sweet Dry Vermicelli)': 'https://images.unsplash.com/photo-1624561172888-ac93c696e10c?w=800',
   'Firni (Creamy Rice Pudding in Clay Cup)': 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800',
   'Morog Chaap (Mughlai Braised Chicken)': 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800',
-  'Beef Shikampuri Kebab': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+  'Beef Shikampuri Kebab': 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
   'Panta Ilish with Dry Chili': 'https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800',
-  'Kakral Chingri Bhorta': 'https://images.unsplash.com/photo-1565559673600-d9bcffb78b46?w=800',
+  'Kakral Chingri Bhorta': 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800',
 };
 
 for (let i = 0; i < additionalTitles.length; i++) {

@@ -83,7 +83,7 @@ const westernRecipes = [
     cook_time: 150,
     base_servings: 6,
     description: 'Julia Child inspired burgundy beef stew braised in dry red wine, beef stock, carrots, pearl onions, and sautéed cremini mushrooms.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=800',
     ingredients: [
       { name: 'chuck roast beef cubes', base_quantity: 1200, unit: 'g', department: 'Meat/Seafood' },
       { name: 'bacon lardons', base_quantity: 150, unit: 'g', department: 'Meat/Seafood' },
@@ -157,7 +157,7 @@ const westernRecipes = [
     cook_time: 30,
     base_servings: 4,
     description: 'Hearty East Coast classic with fresh tender clams, crisp bacon lardons, diced Yukon gold potatoes, and rich cream broth.',
-    thumbnail_url: 'https://images.unsplash.com/photo-1534482421-64566f976cfa?w=800',
+    thumbnail_url: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800',
     ingredients: [
       { name: 'canned or fresh clams in juice', base_quantity: 2, unit: 'can', department: 'Meat/Seafood' },
       { name: 'thick cut bacon diced', base_quantity: 4, unit: 'slice', department: 'Meat/Seafood' },
@@ -298,12 +298,12 @@ const additionalWesternThumbnails = {
   'Velvety Roasted Butternut Squash Soup': 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=800',
   'Italian Minestrone with Cannellini Beans': 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800',
   'Grilled Salmon with Steamed Asparagus': 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800',
-  'Swedish Meatballs with Lingonberry Jam': 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800',
-  'Crispy Calamari Fritti with Marinara': 'https://images.unsplash.com/photo-1562802378-063ec186a863?w=800',
-  'Shakshuka with Crumbled Feta': 'https://images.unsplash.com/photo-1584734638093-ed8869c71f85?w=800',
-  'Roasted Lemon Rosemary Whole Chicken': 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800',
-  'Classic Chicken Cordon Bleu': 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800',
-  'Smoky Pulled Pork Sliders': 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800',
+  'Swedish Meatballs with Lingonberry Jam': 'https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800',
+  'Crispy Calamari Fritti with Marinara': 'https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?w=800',
+  'Shakshuka with Crumbled Feta': 'https://images.unsplash.com/photo-1590412200988-a436970781fa?w=800',
+  'Roasted Lemon Rosemary Whole Chicken': 'https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800',
+  'Classic Chicken Cordon Bleu': 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800',
+  'Smoky Pulled Pork Sliders': 'https://images.unsplash.com/photo-1623653387945-2fd25214f8fc?w=800',
   'Warm Spinach and Artichoke Dip': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800',
   'Linguine alle Vongole (Clam Pasta)': 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800',
   'French Cr\u00eapes with Chantilly Cream': 'https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800',
@@ -313,7 +313,7 @@ const additionalWesternThumbnails = {
   'Molten Chocolate Lava Cake': 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800',
   'Caramelized Apple Tarte Tatin': 'https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800',
   'Vanilla Bean Cr\u00e8me Br\u00fbl\u00e9e': 'https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=800',
-  'Avocado Toast with Poached Egg': 'https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=800',
+  'Avocado Toast with Poached Egg': 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800',
 };
 
 for (let i = 0; i < additionalWestern.length; i++) {
